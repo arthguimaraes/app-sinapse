@@ -1,0 +1,555 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/inter';
+@import '@fontsource-variable/jetbrains-mono';
+@import '@fontsource-variable/space-grotesk';
+@import '@fontsource-variable/fraunces/full.css';
+@import '@fontsource-variable/bricolage-grotesque';
+
+@theme static {
+  /* Identidade "Atlas Noturno": tinta quente, marfim e latão. */
+  --color-bg: #0e0d0b;
+  --color-surface: #191713;
+  --color-elevated: #24211b;
+  --color-border: rgb(243 234 216 / 11%);
+  --color-text: #f3ead8;
+  --color-text-muted: #a99f8b;
+  --color-accent: #e9b44c;
+  --color-accent-strong: #c98f1e;
+  --color-correct: #7fd17a;
+  --color-present: #f0a63a;
+  --color-absent: #3a362e;
+  --color-wrong: #ef6a5b;
+
+  --color-geografia: #3fc1a5;
+  --color-matematica: #8ea2ff;
+  --color-quimica: #b6d95a;
+  --color-ingles: #ff9e57;
+  --color-portugues: #ff7b93;
+  --color-historia: #d9a46c;
+  --color-ciencias: #6cc3f2;
+  --color-computacao: #e6dd5a;
+
+  --font-sans: 'Bricolage Grotesque Variable', sans-serif;
+  --font-display: 'Fraunces Variable', Georgia, serif;
+  --font-mono: 'JetBrains Mono Variable', monospace;
+
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-base: 16px;
+  --text-xl: 20px;
+  --text-2xl: 28px;
+  --text-4xl: 40px;
+  --text-hero: clamp(46px, 7vw, 88px);
+
+  --radius-card: 6px;
+  --radius-stage: 14px;
+  --radius-pill: 8px;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --animate-enter: enter var(--duration-slow) var(--ease-out) both;
+
+  /* Rigidez 260 e amortecimento 24, da especificação. */
+  --ease-spring: linear(0, 0.2 12%, 0.62 27%, 0.93 42%, 1.04 54%, 1.06 62%, 1.02 80%, 1);
+  --animate-flip: flip var(--duration-slow) ease-in-out both;
+  --animate-pop: pop var(--duration-fast) var(--ease-out);
+  --animate-land: land var(--duration-slow) var(--ease-spring) backwards; /* backwards: depois de entrar, não prende o transform (a inclinação volta suave) */
+  --animate-hop: hop 500ms var(--ease-out);
+  --animate-pulse-wrong: vignette 700ms ease-out both;
+  --animate-drift: drift 24s ease-in-out infinite alternate;
+  --animate-spark: spark 4s linear infinite;
+  --animate-urgent: urgent 1s ease-in-out infinite;
+  --animate-shimmer: shimmer 1.4s linear infinite;
+  --animate-ripple: ripple 1.8s ease-out infinite;
+  --animate-flutter: flutter 900ms ease-in-out infinite alternate;
+  --animate-shake: shake var(--duration-base) linear;
+
+  /* A casa começa neutra e só mostra a cor na segunda metade do giro. */
+  @keyframes flip {
+    0% {
+      transform: rotateX(0);
+      background: var(--color-elevated);
+      color: var(--color-text);
+    }
+    49% {
+      background: var(--color-elevated);
+      color: var(--color-text);
+    }
+    50% {
+      transform: rotateX(90deg);
+    }
+  }
+
+  @keyframes pop {
+    50% {
+      transform: scale(1.12);
+    }
+  }
+
+  @keyframes land {
+    from {
+      opacity: 0;
+      transform: translateY(24px) scale(0.94);
+    }
+  }
+
+  @keyframes hop {
+    40% {
+      transform: translateY(-14px);
+    }
+  }
+
+  @keyframes vignette {
+    from {
+      opacity: 1;
+    }
+    to {
+      opacity: 0;
+    }
+  }
+
+  @keyframes drift {
+    to {
+      transform: translate(8%, 6%) scale(1.15);
+    }
+  }
+
+  @keyframes spark {
+    from {
+      offset-distance: 0%;
+    }
+    to {
+      offset-distance: 100%;
+    }
+  }
+
+  @keyframes ripple {
+    to {
+      opacity: 0;
+      transform: scale(2);
+    }
+  }
+
+  @keyframes flutter {
+    from {
+      transform: translateY(-5px);
+    }
+    to {
+      transform: translateY(5px);
+    }
+  }
+
+  @keyframes urgent {
+    50% {
+      transform: scale(1.08);
+    }
+  }
+
+  @keyframes shimmer {
+    from {
+      transform: translateX(-100%);
+    }
+    to {
+      transform: translateX(100%);
+    }
+  }
+
+  @keyframes shake {
+    25%,
+    75% {
+      transform: translateX(-6px);
+    }
+    50% {
+      transform: translateX(6px);
+    }
+  }
+
+  --animate-point: point var(--duration-slow) var(--ease-out);
+
+  @keyframes point {
+    from {
+      transform: rotate(0);
+    }
+  }
+
+  @keyframes enter {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+  }
+}
+
+/* Cor da matéria em cena: cada tela ou cartão define --subject com tint(). */
+@theme inline {
+  --color-subject: var(--subject);
+}
+
+:root {
+  color-scheme: dark;
+  --subject: #f0c060; /* latão claro o bastante para texto */
+  --on-subject: #17120a;
+  --globe-land: #8a7f68;
+  --globe-river: #6cc3f2;
+  --shade: rgb(0 0 0 / 60%);
+  --shine: rgb(255 240 210 / 10%);
+  /* Grão de papel: um ruído fixo que tira o aspecto chapado das superfícies. */
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .92 0 0 0 0 .8 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  --duration-fast: 120ms;
+  --duration-base: 220ms;
+  --duration-slow: 420ms;
+}
+
+
+body {
+  background: var(--color-bg);
+  color: var(--color-text);
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+.font-display {
+  font-variation-settings: 'SOFT' 100, 'WONK' 1;
+  letter-spacing: -0.01em;
+}
+::selection {
+  background: color-mix(in srgb, var(--subject) 40%, transparent);
+}
+
+:focus-visible {
+  outline: 2px solid var(--subject);
+  outline-offset: 3px;
+}
+
+[data-tip]:not(button) {
+  cursor: help;
+}
+
+progress {
+  appearance: none;
+  overflow: hidden;
+  border-radius: 999px;
+}
+progress::-webkit-progress-bar {
+  background: var(--color-elevated);
+}
+progress::-webkit-progress-value {
+  border-radius: 999px;
+  background: linear-gradient(90deg, color-mix(in srgb, var(--subject) 60%, #fff3), var(--subject));
+  box-shadow: 0 0 12px var(--subject);
+}
+
+/* Superfície: cartão com moldura dupla (borda + filete interno da cor da matéria) e grão de papel. */
+@utility panel {
+  border: 1px solid var(--color-border);
+  background:
+    var(--grain),
+    radial-gradient(120% 80% at 0% 0%, color-mix(in srgb, var(--subject) 9%, transparent), transparent 55%),
+    linear-gradient(180deg, color-mix(in srgb, var(--color-elevated) 60%, transparent), transparent 40%),
+    var(--color-surface);
+  box-shadow:
+    inset 0 0 0 5px var(--color-surface),
+    inset 0 0 0 6px color-mix(in srgb, var(--subject) 16%, transparent),
+    inset 0 1px 0 6px var(--shine),
+    0 24px 50px -28px var(--shade),
+    0 2px 0 rgb(0 0 0 / 35%);
+}
+
+/* Peça de jogo: bloco com chanfro de luz em cima e base grossa que afunda ao apertar. */
+@utility key {
+  cursor: pointer;
+  border: 1px solid color-mix(in srgb, var(--subject) 26%, var(--color-border));
+  background:
+    linear-gradient(180deg, rgb(255 240 210 / 6%), transparent 60%),
+    var(--color-elevated);
+  box-shadow:
+    inset 0 1px 0 var(--shine),
+    0 5px 0 color-mix(in srgb, var(--subject) 28%, #0a0907),
+    0 10px 18px -10px var(--shade);
+  transition:
+    transform var(--duration-fast) var(--ease-out),
+    box-shadow var(--duration-fast) var(--ease-out),
+    border-color var(--duration-fast);
+  &:hover:not(:disabled) {
+    border-color: var(--subject);
+    transform: translateY(-2px);
+    box-shadow:
+      inset 0 1px 0 var(--shine),
+      0 7px 0 color-mix(in srgb, var(--subject) 40%, #0a0907),
+      0 14px 24px -12px color-mix(in srgb, var(--subject) 45%, transparent);
+  }
+  &:active:not(:disabled) {
+    transform: translateY(4px);
+    box-shadow:
+      inset 0 1px 0 var(--shine),
+      0 1px 0 color-mix(in srgb, var(--subject) 28%, #0a0907);
+  }
+  &:disabled {
+    cursor: default;
+  }
+}
+
+/* O cartão clicado cresce até virar a tela do jogo. */
+@utility stage {
+  view-transition-name: stage;
+}
+::view-transition {
+  pointer-events: none;
+}
+::view-transition-group(*),
+::view-transition-old(*),
+::view-transition-new(*) {
+  animation-duration: 360ms;
+  animation-timing-function: var(--ease-out);
+}
+::view-transition-old(stage),
+::view-transition-new(stage) {
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --animate-enter: fade var(--duration-slow) both;
+    --animate-land: fade var(--duration-slow) both;
+    --animate-point: none;
+    --animate-flip: fade var(--duration-base) both;
+    --animate-shake: none;
+    --animate-pop: none;
+    --animate-hop: none;
+    --animate-drift: none;
+    --animate-spark: none;
+    --animate-urgent: none;
+    --animate-shimmer: none;
+    --animate-ripple: none;
+    --animate-flutter: none;
+  }
+  .key:hover:not(:disabled),
+  .key:active:not(:disabled) {
+    transform: none;
+  }
+  ::view-transition-group(*) {
+    animation: none;
+  }
+  @keyframes fade {
+    from {
+      opacity: 0;
+    }
+  }
+}
+
+/* Cada matéria veste a tela do jogo de um jeito, com as mesmas cores, fontes e cantos. */
+
+/* Geografia: o jogo ocupa a largura toda e o resultado flutua por cima, como num mapa. */
+[data-look='geografia'] {
+  max-width: 96rem;
+}
+[data-look='geografia'] .stage {
+  background: color-mix(in srgb, var(--color-surface) 55%, transparent);
+  backdrop-filter: blur(6px);
+  border-color: color-mix(in srgb, var(--subject) 35%, transparent);
+}
+@media (min-width: 900px) {
+  [data-look='geografia'] .result {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    z-index: 20;
+    width: min(440px, calc(100vw - 48px));
+    max-height: calc(100vh - 48px);
+    overflow: auto;
+    backdrop-filter: blur(14px);
+    background: color-mix(in srgb, var(--color-surface) 88%, transparent);
+    box-shadow: 0 24px 60px -20px #000c;
+  }
+}
+
+/* História: cartão de arquivo com aba, selo de data e alternativas em fichas. */
+[data-look='historia'] .stage {
+  position: relative;
+  margin-top: 22px;
+  border-top-left-radius: 0;
+  background: linear-gradient(color-mix(in srgb, var(--subject) 6%, var(--color-surface)), var(--color-surface));
+}
+[data-look='historia'] .stage::before {
+  content: 'ARQUIVO · ' attr(data-stamp);
+  position: absolute;
+  left: -1px;
+  bottom: 100%;
+  padding: 4px 18px;
+  border: 1px solid var(--color-border);
+  border-bottom: 0;
+  border-radius: 12px 12px 0 0;
+  background: color-mix(in srgb, var(--subject) 6%, var(--color-surface));
+  font: 600 12px var(--font-mono);
+  letter-spacing: 0.12em;
+  color: var(--subject);
+}
+[data-look='historia'] .stage::after {
+  content: 'Nº ' attr(data-stamp);
+  position: absolute;
+  top: 18px;
+  right: 22px;
+  padding: 4px 10px;
+  border: 2px solid var(--subject);
+  border-radius: 6px;
+  font: 700 13px var(--font-mono);
+  color: var(--subject);
+  opacity: 0.45;
+  rotate: 8deg;
+  pointer-events: none;
+}
+[data-look='historia'] ol .key {
+  border-left: 6px solid var(--subject);
+  border-radius: 4px 12px 12px 4px;
+  background-image: repeating-linear-gradient(transparent 0 26px, var(--color-border) 26px 27px);
+}
+
+/* Ciências: painel de observatório, com a pergunta numa lente graduada. */
+[data-look='ciencias'] .stage {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background: radial-gradient(circle at 50% 0%, color-mix(in srgb, var(--subject) 16%, var(--color-surface)), var(--color-surface) 62%);
+}
+[data-look='ciencias'] .stage::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: -220px;
+  width: 520px;
+  aspect-ratio: 1;
+  translate: -50% 0;
+  border-radius: 50%;
+  background: repeating-conic-gradient(var(--subject) 0 0.4deg, transparent 0.4deg 6deg);
+  mask: radial-gradient(closest-side, transparent 92%, #000 93% 98%, transparent 99%);
+  z-index: -1;
+  opacity: 0.3;
+  pointer-events: none;
+  animation: turn 60s linear infinite;
+}
+@keyframes turn {
+  to {
+    rotate: 1turn;
+  }
+}
+
+/* Computação: janela de terminal, tudo em fonte de código, e a resposta "compilando". */
+[data-look='computacao'] .stage,
+[data-look='computacao'] .result {
+  padding-top: 52px;
+  position: relative;
+  font-family: var(--font-mono);
+}
+[data-look='computacao'] .stage::before,
+[data-look='computacao'] .result::before {
+  content: '● ● ●   ~/sinapse — ' attr(data-stamp);
+  position: absolute;
+  inset: 0 0 auto;
+  padding: 8px 18px;
+  border-bottom: 1px solid var(--color-border);
+  background: color-mix(in srgb, var(--color-bg) 60%, transparent);
+  font: 12px var(--font-mono);
+  color: var(--color-text-muted);
+  white-space: pre;
+}
+[data-look='computacao'] .result [role='status']::before {
+  content: '$ compilando resposta... ok';
+  display: block;
+  overflow: hidden;
+  white-space: nowrap;
+  width: 28ch;
+  font-size: 13px;
+  color: var(--color-text-muted);
+  animation: typing 0.7s steps(28) both;
+}
+@keyframes typing {
+  from {
+    width: 0;
+  }
+}
+
+/* Línguas: caderno pautado, com margem vermelha e letras de carimbo. */
+:is([data-look='portugues'], [data-look='ingles']) .stage {
+  background:
+    linear-gradient(90deg, transparent 38px, color-mix(in srgb, var(--color-wrong) 45%, transparent) 38px 40px, transparent 40px),
+    repeating-linear-gradient(var(--color-surface) 0 31px, color-mix(in srgb, var(--subject) 14%, transparent) 31px 32px);
+  padding-left: 60px;
+}
+:is([data-look='portugues'], [data-look='ingles']) .stage :is(.animate-flip, .animate-pop) {
+  font-family: var(--font-display);
+  text-shadow: 0 1px 0 #0006;
+  rotate: -2deg;
+}
+:is([data-look='portugues'], [data-look='ingles']) .stage :is(.animate-flip, .animate-pop):nth-child(even) {
+  rotate: 2deg;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-look] .stage::before,
+  [data-look] [role='status']::before {
+    animation: none;
+  }
+}
+
+/* Holofote: luz que segue o mouse dentro do cartão, e borda que acende perto do ponteiro. */
+:is(.tile, .game-card)::before,
+:is(.tile, .game-card)::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 300ms var(--ease-out);
+}
+:is(.tile, .game-card)::before {
+  background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), color-mix(in srgb, var(--subject) 16%, transparent), transparent 45%);
+}
+:is(.tile, .game-card)::after {
+  padding: 1.5px;
+  background: radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), var(--subject), transparent 60%);
+  mask:
+    linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  mask-composite: exclude;
+}
+:is(.tile, .game-card):hover::before,
+:is(.tile, .game-card):hover::after {
+  opacity: 1;
+}
+.game-card {
+  transform-style: preserve-3d;
+  background:
+    var(--grain),
+    linear-gradient(160deg, color-mix(in srgb, var(--subject) 7%, var(--color-surface)), var(--color-surface) 60%);
+  box-shadow: 0 20px 40px -24px var(--shade);
+}
+.game-card:hover {
+  box-shadow: 0 30px 60px -24px color-mix(in srgb, var(--subject) 40%, transparent);
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(.tile, .game-card)::before,
+  :is(.tile, .game-card)::after {
+    display: none;
+  }
+}
+
+/* Barra de título da janela (só no app instalado): o app a desenha e o Windows põe os botões por cima. */
+:root {
+  --bar: 0px;
+}
+.in-app {
+  --bar: 36px;
+}
+.in-app body {
+  padding-top: var(--bar);
+}
+.title-bar {
+  -webkit-app-region: drag;
+  app-region: drag;
+}

@@ -1,0 +1,62 @@
+{
+  "name": "sinapse",
+  "private": true,
+  "main": "electron/main.js",
+  "scripts": {
+    "setup": "npm install && npm install --prefix frontend && py -3.12 -m venv backend/.venv && backend\\.venv\\Scripts\\python -m pip install -r backend/requirements.txt",
+    "dev": "electron .",
+    "start": "electron . --pronto",
+    "build": "npm run build --prefix frontend",
+    "test": "cd backend && .venv\\Scripts\\python -m pytest -q && cd ../frontend && npm test",
+    "dist": "npm run build && node electron/pack-server.cjs && node -e \"require('fs').rmSync('build/instalador', {recursive: true, force: true})\" && npm version patch --no-git-tag-version && electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
+  },
+  "version": "1.0.2",
+  "description": "Minijogos educativos com dificuldade adaptativa.",
+  "author": "Sinapse",
+  "build": {
+    "appId": "app.sinapse",
+    "productName": "Sinapse",
+    "directories": {
+      "output": "build/instalador"
+    },
+    "files": [
+      "electron/main.js",
+      "electron/brand/icon.png",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "build/server/sinapse-server",
+        "to": "server"
+      }
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "electron/brand/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "installerIcon": "electron/brand/icon.ico",
+      "uninstallerIcon": "electron/brand/icon.ico",
+      "installerHeaderIcon": "electron/brand/icon.ico",
+      "installerSidebar": "electron/brand/sidebar.bmp",
+      "uninstallerSidebar": "electron/brand/sidebar.bmp",
+      "installerHeader": "electron/brand/header.bmp",
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Sinapse",
+      "installerLanguages": [
+        "pt_BR"
+      ],
+      "language": "1046",
+      "runAfterFinish": true,
+      "artifactName": "sinapse-installer.${ext}"
+    }
+  }
+}

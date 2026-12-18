@@ -1,0 +1,1370 @@
+{
+ "concept:Adição": {
+  "generated_by": "claude (chat)",
+  "summary": "A adição é uma das operações básicas da aritmética, a parte da matemática que trabalha com números. Em sua forma mais simples, ela junta dois números e gera um único valor, chamado soma, total ou resultado. Ao somar mais números, basta repetir a operação. Ela também pode ser geométrica: a partir de dois segmentos de reta, linhas com início e fim, é possível obter um terceiro com comprimento igual à soma dos dois."
+ },
+ "concept:Configuração eletrônica": {
+  "generated_by": "claude (chat)",
+  "summary": "A configuração eletrônica mostra como os elétrons, partículas com carga negativa, se distribuem pelos orbitais de um átomo ou molécula, que são as regiões onde eles se encontram. Por exemplo, a configuração do neônio é 1s² 2s² 2p⁶, o que indica que os subníveis 1s, 2s e 2p têm, respectivamente, dois, dois e seis elétrons. Ela ajuda a entender a tabela periódica, as ligações químicas, as fórmulas dos compostos e a forma das moléculas, além de explicar propriedades de lasers e semicondutores."
+ },
+ "concept:Constante de Avogadro": {
+  "generated_by": "claude (chat)",
+  "summary": "A constante de Avogadro é o número de moléculas existentes em um mol de uma substância, sendo o mol uma unidade de quantidade de substância, uma das sete unidades básicas do Sistema Internacional de Unidades (SI). Seu valor é 6,022 140 76 × 10²³ por mol. Por exemplo, um grama de hidrogênio tem 6,022 × 10²³ átomos, e 12 gramas de carbono-12 têm o mesmo número de átomos. Ela é fundamental para entender a composição das moléculas e suas combinações."
+ },
+ "concept:Derivada": {
+  "generated_by": "claude (chat)",
+  "summary": "A derivada de uma função em um ponto mostra a taxa de variação instantânea de y em relação a x, para y = f(x). Por exemplo, a velocidade é a derivada da função espaço, e a aceleração é a derivada da velocidade. Geometricamente, a derivada em um ponto é a inclinação da reta tangente ao gráfico da função naquele ponto, isto é, da reta que encosta na curva ali."
+ },
+ "concept:Determinante": {
+  "generated_by": "claude (chat)",
+  "summary": "O determinante é um número associado a cada matriz quadrada, ou seja, a uma tabela de números com o mesmo número de linhas e colunas. Ele indica se a matriz tem inversa: quando o determinante é igual a 0, a matriz não tem inversa. Para matrizes de ordem 2, calcula-se ad − bc, sendo a, b, c e d os elementos da tabela. Geometricamente, o determinante mostra o fator pelo qual uma transformação altera o volume."
+ },
+ "concept:Divisão": {
+  "generated_by": "claude (chat)",
+  "summary": "A divisão é a operação inversa da multiplicação, ou seja, desfaz o que a multiplicação fez. Dividir por um elemento só faz sentido quando multiplicar por ele é uma função bijetora, isto é, uma função que associa cada valor a um único resultado e vice-versa. No conjunto dos números inteiros, essa condição não vale para o zero, por isso não se define divisão por zero."
+ },
+ "concept:Equação linear": {
+  "generated_by": "claude (chat)",
+  "summary": "Uma equação linear é uma equação de grau um, ou seja, em que as variáveis não aparecem elevadas a potências maiores que um, e pode ser escrita como p = 0, sendo p uma expressão polinomial. Nem sempre ela tem solução dentro do conjunto de números dos seus coeficientes, isto é, dos números que multiplicam as variáveis, mas sempre tem solução em algum conjunto maior que o contém. Equações lineares com coeficientes reais são muito importantes em física, engenharia e matemática aplicada. Muitos problemas não lineares podem ser aproximados localmente por equações lineares."
+ },
+ "concept:Equação quadrática": {
+  "generated_by": "claude (chat)",
+  "summary": "Uma equação quadrática, ou equação do segundo grau, é uma equação polinomial de grau dois, da forma ax² + bx + c = 0, em que x é a incógnita (o valor a descobrir) e a, b e c são constantes, com a diferente de zero. O nome vem do latim quadratus, que significa quadrado. Ela pode ser resolvida por fatoração, por completamento de quadrados, por gráficos, pelo método de Newton ou por uma fórmula. Um uso frequente dela é em modelos simples de trajetórias de projéteis em movimento."
+ },
+ "concept:Equação química": {
+  "generated_by": "claude (chat)",
+  "summary": "Equação química é a forma de representar, com símbolos, uma reação química, que é o processo em que uma matéria se converte em outra. As substâncias que reagem são chamadas de reagentes, e as substâncias formadas são chamadas de produtos. Em outras palavras, a equação registra o que entra e o que sai numa transformação química."
+ },
+ "concept:Fração": {
+  "generated_by": "claude (chat)",
+  "summary": "Fração é uma maneira de expressar uma quantidade a partir de uma razão, isto é, de uma relação entre dois números inteiros, ou seja, números sem parte decimal. A palavra vem do latim fractus, que significa partido, dividido ou quebrado. Ela deriva do verbo frangere, que quer dizer quebrar."
+ },
+ "concept:Função (matemática)": {
+  "generated_by": "claude (chat)",
+  "summary": "Função é uma regra que associa a cada elemento de um conjunto X exatamente um elemento de um conjunto Y. O conjunto X é o domínio, e o conjunto Y é o contradomínio. Ela descreve como uma quantidade variável depende de outra, como a posição de um planeta em relação ao tempo. Quando a função vem de uma expressão, como f(x)=x²+1, calcular seu valor em um ponto é chamado de avaliação."
+ },
+ "concept:Função trigonométrica": {
+  "generated_by": "claude (chat)",
+  "summary": "Funções trigonométricas relacionam um ângulo de um triângulo retângulo a razões entre dois comprimentos de seus lados. Elas são usadas em ciências ligadas à geometria, como a navegação e a geodésia. As mais conhecidas são seno, cosseno e tangente, e as outras três são suas recíprocas. Para valer para qualquer ângulo, usa-se o círculo unitário, que é um círculo de raio 1."
+ },
+ "concept:Grupo da tabela periódica": {
+  "generated_by": "claude (chat)",
+  "summary": "Grupo é cada coluna vertical da tabela periódica. Os elementos de um mesmo grupo costumam ter propriedades semelhantes, porque a maioria das propriedades químicas depende dos elétrons mais externos dos átomos, que ficam na camada de valência. Os grupos são numerados de 1 a 18. Antigamente, a numeração ia de 1 a 8, com subdivisões A e B, hoje não recomendada pela IUPAC."
+ },
+ "concept:Integral": {
+  "generated_by": "claude (chat)",
+  "summary": "Integral é o análogo contínuo de uma soma discreta, isto é, de uma soma de partes separadas, usado para calcular áreas, volumes e suas generalizações. Ela foi criada para resolver problemas como achar a área sob uma curva e o deslocamento a partir da velocidade. O processo de calcular uma integral chama-se integração, uma das operações fundamentais do cálculo. A integral indefinida também é conhecida como antiderivada ou primitiva."
+ },
+ "concept:Integração por partes": {
+  "generated_by": "claude (chat)",
+  "summary": "Integração por partes é um método do cálculo integral que expressa a integral de um produto de funções como outra integral. Ele pode ser visto como uma versão integrada da regra do produto. A fórmula típica é ∫ₐᵇ f(x)g′(x)dx = [f(x)g(x)]ₐᵇ − ∫ₐᵇ f′(x)g(x)dx, válida para funções diferenciáveis com derivadas contínuas. De forma mais enxuta, ∫udv = uv − ∫vdu."
+ },
+ "concept:Logaritmo": {
+  "generated_by": "claude (chat)",
+  "summary": "Logaritmo é o expoente ao qual uma base fixa deve ser elevada para produzir um número. Expoente é o número pequeno escrito acima da base. Por exemplo, o logaritmo de 1 000 na base 10 é 3, porque 10³ = 1 000. O logaritmo natural usa a constante e, cerca de 2,718, como base. Foi criado por John Napier, em 1614, para simplificar cálculos."
+ },
+ "concept:Massa molar": {
+  "generated_by": "claude (chat)",
+  "summary": "Massa molar é a massa, em gramas, de um mol de partículas, como átomos ou moléculas. Ela é indicada por M ou MM e se expressa em g/mol. Por exemplo, a água (H₂O) tem massa molar de 18 g/mol, somando 2 g do hidrogênio e 16 g do oxigênio. O mol converte a unidade de massa atômica em gramas, graças à constante de Avogadro, de cerca de 6,022 × 10²³."
+ },
+ "concept:Mol": {
+  "generated_by": "claude (chat)",
+  "summary": "Mol é a unidade de base do Sistema Internacional de Unidades (SI) para a quantidade de substância, muito usada na química. Ele simplifica a representação de proporções químicas e o cálculo de concentrações. Um mol contém exatamente 6,022 140 76 × 10²³ entidades elementares, a constante de Avogadro. Ele é comparado à dúzia, mas só serve para contar partículas como átomos e moléculas."
+ },
+ "concept:Multiplicação": {
+  "generated_by": "claude (chat)",
+  "summary": "Multiplicação é uma forma simples de somar uma quantidade finita de números iguais. O resultado é chamado produto, e os números multiplicados são chamados de coeficientes ou operandos. Por exemplo, 3 × 5 = 5 + 5 + 5 = 15. Ao lado da adição, da divisão e da subtração, ela é uma das quatro operações fundamentais da aritmética."
+ },
+ "concept:Número de oxidação": {
+  "generated_by": "claude (chat)",
+  "summary": "Número de oxidação, ou nox, é a carga que um átomo teria em uma substância se todas as ligações fossem iônicas. Se esse número aumenta numa reação de oxirredução, o átomo perde elétrons; se diminui, ele ganha. Um bom exemplo é o cromo: no estado III é essencial ao corpo humano, e no estado VI é extremamente tóxico."
+ },
+ "concept:Ordem de operações": {
+  "generated_by": "claude (chat)",
+  "summary": "Ordem de operações é a convenção que indica em que sequência as operações de uma expressão devem ser feitas. Na notação polonesa, e na notação polonesa inversa, que são outras formas de indicar essa precedência, os operadores de ordem não são necessários. Em vez disso, quem calcula deve organizar mentalmente os operandos e as operações."
+ },
+ "concept:Período da tabela periódica": {
+  "generated_by": "claude (chat)",
+  "summary": "Período, ou série, é cada uma das 7 linhas da tabela periódica, e indica quantos níveis de energia os elétrons ocupam. Por exemplo, o gálio está no 4º período, por isso tem 4 níveis eletrônicos. Os níveis são nomeados de K a Q, e cada um comporta um número máximo de elétrons: K=2, L=8, M=18, N=32, O=32, P=18 e Q=8."
+ },
+ "concept:Porcentagem": {
+  "generated_by": "claude (chat)",
+  "summary": "Porcentagem, também escrita como percentagem, é uma medida de razão com base 100. Ela expressa uma proporção entre uma parte e um inteiro por meio de uma fração de denominador 100, ou seja, dividindo um número por 100. O nome vem do latim per centum, que significa por cento, e costuma ser indicado pelo símbolo %."
+ },
+ "concept:Potenciação": {
+  "generated_by": "claude (chat)",
+  "summary": "Potenciação, ou exponenciação, é uma operação escrita como aⁿ, com a base a e o expoente n. Quando n é um número natural maior que 1, aⁿ indica multiplicar a base por ela mesma n vezes. Por exemplo, a² lê-se a ao quadrado, e a³ lê-se a ao cubo. Ela também pode ser definida com expoente inteiro negativo, desde que a base seja diferente de zero."
+ },
+ "concept:Raiz quadrada": {
+  "generated_by": "claude (chat)",
+  "summary": "Raiz quadrada de x é o número positivo y que, multiplicado por si mesmo, resulta em x. Todo número real não negativo tem uma única raiz quadrada não negativa, chamada raiz principal, escrita como √x. Por exemplo, √9 = 3, pois 3 × 3 = 9. Embora (−3)² também seja 9, −3 não é a raiz principal, e por isso a fórmula de Bháskara leva o sinal ± na frente do √."
+ },
+ "concept:Regra de três simples": {
+  "generated_by": "claude (chat)",
+  "summary": "Regra de três simples é uma forma de descobrir um valor a partir de outros três, em pares de grandezas relacionadas. É preciso saber se as grandezas são diretamente ou inversamente proporcionais. Se, quando uma grandeza cresce n vezes, a outra também cresce n vezes, elas são diretamente proporcionais, e o cálculo segue b₁/b₂ = a₁/a₂. Se forem inversamente proporcionais, uma das frações deve ser invertida, ficando b₁/b₂ = a₂/a₁."
+ },
+ "concept:Regra do produto": {
+  "generated_by": "claude (chat)",
+  "summary": "Regra do produto, também chamada de lei de Leibniz, permite derivar o produto de duas funções diferenciáveis. Derivada é a medida de como uma função varia. Segundo a regra, a derivada do produto é a primeira função vezes a derivada da segunda, mais a segunda função vezes a derivada da primeira. Em notação de Leibniz: d/dx(uv) = u·dv/dx + v·du/dx."
+ },
+ "concept:Sistema de equações lineares": {
+  "generated_by": "claude (chat)",
+  "summary": "Sistema de equações lineares é um conjunto finito de equações lineares aplicadas às mesmas variáveis. Por exemplo, 3x + 2y − z = 1; 2x − 2y + 4z = −2; e −x + 1/2y − z = 0 formam um sistema com as variáveis x, y e z. Uma solução atribui números às variáveis de modo que todas as equações fiquem verdadeiras, como x = 1; y = −2; e z = −2. Esses sistemas aparecem em física, economia, engenharia e astronomia."
+ },
+ "concept:Subtração": {
+  "generated_by": "claude (chat)",
+  "summary": "Subtração é a operação que mostra quanto resta de um valor (minuendo) quando dele se retira outro valor (subtraendo). O resultado é chamado diferença ou resto, e a operação é representada por a − b = c. Ela é a operação inversa da adição, pois subtrair é o mesmo que somar o oposto do número. Dois números reais, ao serem subtraídos, sempre resultam em um número real."
+ },
+ "concept:Série geométrica": {
+  "generated_by": "claude (chat)",
+  "summary": "Série geométrica é a soma dos termos de uma progressão geométrica infinita, cuja razão entre termos consecutivos é constante. Por exemplo, 1/2 + 1/4 + 1/8 + ... tem razão 1/2, e sua soma converge para 1, isto é, se aproxima desse valor. Arquimedes a usou para calcular a área no interior de uma parábola. Hoje ela aparece em matemática financeira, no cálculo de áreas de fractais e na ciência da computação."
+ },
+ "country:AFG": {
+  "generated_by": "claude (chat)",
+  "summary": "O Afeganistão é um país montanhoso e sem saída para o mar, localizado no centro da Ásia. Seu território foi importante para a Rota da Seda, antigo caminho de comércio, e para a passagem de muitos povos. Arqueólogos encontraram sinais de presença humana muito antiga na região. Por ficar entre o Oriente Médio, a Ásia Central e o sul da Ásia, o país abrigou vários povos ao longo do tempo."
+ },
+ "country:AGO": {
+  "generated_by": "claude (chat)",
+  "summary": "Angola é um país da costa oeste da África Austral, banhado pelo Oceano Atlântico. Seu território foi habitado por povos antigos, como os khoisan, e depois por povos bantos, como os ambundos, os congos e os ovimbundos. Os portugueses chegaram no século XV e, por mais de quatro séculos, o país foi colônia de Portugal. Só no século XIX os europeus alcançaram o controle efetivo do interior."
+ },
+ "country:ALB": {
+  "generated_by": "claude (chat)",
+  "summary": "A Albânia é um pequeno país montanhoso no sudeste da Europa, à beira do Mar Adriático. A língua oficial é o albanês, e o país está entre os menos desenvolvidos da Europa. Esteve sob o Império Otomano por mais de quatro séculos e conquistou a independência em 1912. Foi uma nação socialista até 1992, e por muitos anos poucos estrangeiros tinham permissão para entrar."
+ },
+ "country:AND": {
+  "generated_by": "claude (chat)",
+  "summary": "Andorra é um pequeno país sem saída para o mar, entre a França e a Espanha, nas montanhas dos Pireneus. O catalão é a língua tradicional e única língua oficial, e o país tem dois chefes de Estado, chamados copríncipes, que dividem a chefia. A economia depende sobretudo do turismo, e as montanhas permitem esquiar no inverno e praticar atividades ao ar livre nos meses quentes. Andorra não faz parte da União Europeia, mas é membro da ONU."
+ },
+ "country:ARE": {
+  "generated_by": "claude (chat)",
+  "summary": "Os Emirados Árabes Unidos são uma confederação de monarquias chamadas emirados, que funcionam como principados. Ficam no sudeste da península Arábica, às margens do Golfo Pérsico. O islamismo é a religião oficial, e o árabe é a língua oficial. O país tem a sexta maior reserva de petróleo do mundo e uma das economias mais desenvolvidas do Oriente Médio."
+ },
+ "country:ARG": {
+  "generated_by": "claude (chat)",
+  "summary": "A Argentina é um país da América do Sul formado por 23 províncias e por uma cidade autônoma, com autonomia própria. Fica entre a cordilheira dos Andes, a oeste, e o Oceano Atlântico, a leste. O país reivindica parte da Antártida e as Ilhas Malvinas, que são administradas pelo Reino Unido. Ele surgiu como Estado sucessor do Vice-Reino do Rio da Prata, colônia espanhola fundada em 1776."
+ },
+ "country:ARM": {
+  "generated_by": "claude (chat)",
+  "summary": "A Armênia é um país montanhoso, sem saída para o mar, na região do Cáucaso, entre o Mar Negro e o Mar Cáspio. Foi o primeiro país a adotar o cristianismo como religião oficial do governo, em 301, e a fé cristã continua muito ligada ao povo. Já fez parte da União Soviética. Entre 1915 e 1923, sofreu o que muitos historiadores consideram o primeiro genocídio do século XX, fato que a Turquia nega até hoje."
+ },
+ "country:ATG": {
+  "generated_by": "claude (chat)",
+  "summary": "Antígua e Barbuda é um país independente formado por 37 ilhas, entre o Mar do Caribe e o Oceano Atlântico. Apenas duas são grandes, e as demais são ilhotas, a maioria desabitada. A região foi colonizada pela Espanha, depois passou ao domínio britânico e se tornou independente em 1981. Hoje é uma monarquia que reconhece o rei britânico como chefe de Estado, e o inglês é a língua oficial."
+ },
+ "country:AUS": {
+  "generated_by": "claude (chat)",
+  "summary": "A Austrália é um país do hemisfério sul, na Oceania, que inclui o menor continente do mundo, a ilha da Tasmânia e várias ilhas vizinhas. Antes da colonização europeia, o continente era habitado por cerca de 250 nações de povos aborígines. Os britânicos começaram a colonizar a região no fim do século XVIII, levando presos para a colônia de Nova Gales do Sul. A expansão britânica levou a conflitos com os aborígines, que tentaram resistir à perda de suas terras."
+ },
+ "country:AUT": {
+  "generated_by": "claude (chat)",
+  "summary": "A Áustria é um país sem saída para o mar, no centro da Europa, com grande parte do território nas montanhas dos Alpes. Esteve no centro da Casa de Habsburgo e depois do Império Austro-Húngaro. Após a Primeira Guerra Mundial, tornou-se república e foi anexada pela Alemanha Nazista em 1938. Em 1955, declarou neutralidade permanente, e hoje é uma república federal com presidente eleito diretamente."
+ },
+ "country:AZE": {
+  "generated_by": "claude (chat)",
+  "summary": "O Azerbaijão é um país da região do Cáucaso, situado entre o Leste Europeu e o Sudoeste Asiático. Foi incorporado à União Soviética em 1920 e declarou independência em 1991, antes da dissolução da União. Em 1918, proclamou independência e tornou-se a primeira república democrática de maioria muçulmana, mas secular, ou seja, sem religião oficial do Estado. Depois do Egito, foi a primeira nação de maioria muçulmana a ter óperas, teatros e universidades modernas."
+ },
+ "country:BDI": {
+  "generated_by": "claude (chat)",
+  "summary": "O Burundi é um pequeno país encravado, ou seja, sem saída para o mar, na África, onde fica a fonte mais distante do rio Nilo. A maior parte da população vive em áreas rurais, e o grupo majoritário é o hútu, seguido por tútsis e tuás. O kirundi é a língua nacional, e o francês e o inglês também são falados. Tem clima equatorial e um planalto ondulado, mas está entre os países mais pobres da África."
+ },
+ "country:BEL": {
+  "generated_by": "claude (chat)",
+  "summary": "A Bélgica é um país da Europa Ocidental, membro fundador da União Europeia, e abriga a sede de importantes organizações internacionais. Fica numa fronteira cultural entre a Europa germânica e a Europa latina, por isso a população se divide sobretudo entre os flamengos, que falam holandês, e os valões, que falam francês. Uma pequena comunidade fala alemão. Essa diversidade de línguas, somada a conflitos políticos e culturais, marcou a história e o complexo sistema de governo do país."
+ },
+ "country:BEN": {
+  "generated_by": "claude (chat)",
+  "summary": "O Benim é um país da África Ocidental, antes conhecido como Daomé, com litoral na Enseada do Benim. Seu idioma oficial é o francês, mas o fon, o bariba, o iorubá e o dendi também são falados. O catolicismo é a religião mais praticada, seguido pelo islamismo, pelo vodum e pelo protestantismo. Entre os séculos XVII e XIX, o Reino do Daomé foi uma das principais entidades políticas da região."
+ },
+ "country:BFA": {
+  "generated_by": "claude (chat)",
+  "summary": "Burquina Fasso é um país africano que, de 1960 a 1984, foi conhecido como República do Alto Volta. Foi ocupado e anexado pela França no fim do século XIX, e seu território era formado principalmente pelos Reinos Mossis. Em 1984, o então chefe de Estado, Thomas Sankara, deu ao país o nome atual. O nome combina palavras de duas línguas locais e significa \"terra das pessoas íntegras\"."
+ },
+ "country:BGD": {
+  "generated_by": "claude (chat)",
+  "summary": "Bangladesh é um país asiático quase todo cercado pela Índia, com litoral no golfo de Bengala. A maior parte do território é formada por planícies baixas, que as cheias dos rios fertilizam, deixando solo fértil nas margens, mas que também destroem vilarejos. O país faz parte de uma região chamada Bengala, que divide com o estado indiano de Bengala Ocidental. O nome significa \"nação bengali\", e o país enfrenta um sério problema de superpopulação, causado por seu rápido crescimento populacional."
+ },
+ "country:BGR": {
+  "generated_by": "claude (chat)",
+  "summary": "A Bulgária é um país do sudeste da Europa, com litoral no Mar Negro. Na Antiguidade, a região foi disputada por trácios, persas, celtas e gregos macedônios, até ser conquistada pelo Império Romano. Os búlgaros fundaram o primeiro Estado búlgaro unificado em 681 e influenciaram as culturas eslavas, desenvolvendo a escrita cirílica, um alfabeto. Depois de inúmeras guerras, o Segundo Império Búlgaro se desintegrou em 1396, e seus territórios ficaram sob domínio otomano por quase cinco séculos."
+ },
+ "country:BHR": {
+  "generated_by": "claude (chat)",
+  "summary": "O Bahrein é um pequeno país insular no golfo Pérsico, formado por mais de trinta ilhas, muitas delas cobertas por desertos. Desde a Antiguidade, a ilha é famosa por sua pesca de pérolas, consideradas as melhores do mundo no século XIX. O país foi protetorado britânico, ou seja, território sob proteção do Reino Unido, a partir de 1861. Declarou independência em 1971 e, em 2011, protestos inspirados na Primavera Árabe foram esmagados com ajuda militar da Arábia Saudita e dos Emirados Árabes Unidos."
+ },
+ "country:BHS": {
+  "generated_by": "claude (chat)",
+  "summary": "As Bahamas são um país insular formado por mais de 700 ilhas, cayos e ilhotas no oceano Atlântico, ao norte de Cuba. Originalmente habitadas pelos lucaianos, um povo do grupo taino, as ilhas receberam em 1492 o primeiro desembarque de Cristóvão Colombo no Novo Mundo. Depois, os espanhóis levaram os lucaianos como escravizados para a ilha Espanhola, quase acabando com a população nativa. Hoje, o país usa o dólar bahamense, que equivale a um dólar dos Estados Unidos."
+ },
+ "country:BIH": {
+  "generated_by": "claude (chat)",
+  "summary": "A Bósnia e Herzegovina é um país do sudeste da Europa, na Península Balcânica, com uma pequena costa no Mar Adriático. A Herzegovina, ao sul, tem clima mediterrâneo. Ao longo da história, a região foi habitada por ilírios e celtas e, depois, por eslavos do sul. Os otomanos anexaram a região no século XV e introduziram o islamismo, e depois ela foi anexada à monarquia austro-húngara."
+ },
+ "country:BLR": {
+  "generated_by": "claude (chat)",
+  "summary": "A Bielorrússia, também chamada Belarus, é um país sem saída para o mar, na Europa Oriental. Cerca de 40% do território é coberto por florestas, e a agricultura e a indústria são seus setores econômicos mais importantes. Ao longo da história, suas terras pertenceram a diferentes Estados, como o Grão-Ducado da Lituânia e o Império Russo. Na Segunda Guerra Mundial, o país perdeu cerca de um terço da população e grande parte dos recursos econômicos."
+ },
+ "country:BLZ": {
+  "generated_by": "claude (chat)",
+  "summary": "Belize é um país da América Central, na costa nordeste da região, e faz parte da região caribenha. A civilização maia se expandiu para essa área e prosperou até cerca de 1200. Foi colônia britânica e conquistou a independência do Reino Unido em 1981. Hoje é o único país da América Central continental que é reino da Commonwealth (Comunidade de Nações), tendo o rei Carlos III como chefe de Estado, representado por um governador-geral."
+ },
+ "country:BOL": {
+  "generated_by": "claude (chat)",
+  "summary": "A Bolívia é um país encravado no centro-oeste da América do Sul, ou seja, cercado por outros países e sem saída para o mar. Antes da chegada dos europeus, sua região andina fazia parte do Império Inca, o maior da era pré-colombiana. Os espanhóis conquistaram o território no século XVI, e a república foi instituída por Simón Bolívar em 1825. Desde então, o país passou por instabilidade política, ditaduras e problemas econômicos, e mantém uma taxa de pobreza ainda elevada."
+ },
+ "country:BRA": {
+  "generated_by": "claude (chat)",
+  "summary": "O Brasil é o maior país da América do Sul e o único país das Américas em que se fala majoritariamente o português. Sua população é uma das mais multiculturais e diversas do mundo, por causa da forte imigração de muitas partes do planeta. Banhado pelo Oceano Atlântico, o país tem um litoral extenso e faz fronteira com quase todos os países sul-americanos. Além do território continental, vários arquipélagos fazem parte do país, como Fernando de Noronha, Ilhabela e Trindade e Martim Vaz."
+ },
+ "country:BRB": {
+  "generated_by": "claude (chat)",
+  "summary": "Barbados é um país insular nas Pequenas Antilhas, na região caribenha, e é a ilha mais oriental do Caribe. Fica fora do principal cinturão de furacões do Atlântico. Habitada pelos caraíbas desde o século XIII, a ilha foi reivindicada por espanhóis e portugueses, mas só se tornou colônia após a chegada de ingleses em 1625. Em 1627, os primeiros colonos ingleses chegaram, e a ilha tornou-se colônia inglesa e depois britânica."
+ },
+ "country:BRN": {
+  "generated_by": "claude (chat)",
+  "summary": "Brunei é um Estado soberano, ou seja, um país independente, localizado na costa norte da ilha de Bornéu, no Sudeste Asiático. Fica cercado pelo estado malaio de Sarauaque, na Malásia, e tem litoral no mar da China Meridional. É o único Estado soberano situado inteiramente na ilha de Bornéu. Brunei se tornou um sultanato no século XIV, e, no auge de seu poder, o sultão Bolkiah controlou regiões do norte de Bornéu e ilhas vizinhas."
+ },
+ "country:BTN": {
+  "generated_by": "claude (chat)",
+  "summary": "O Butão é um país interior, sem litoral, no extremo leste dos Himalaias, entre a China e a Índia. Seu relevo vai de planícies subtropicais no sul até altitudes subalpinas no norte, onde alguns picos passam de 7 000 metros. A religião oficial é o budismo vajrayana, uma forma de budismo seguida pela grande maioria da população. Em 2008, o país fez a transição da monarquia absoluta para a constitucional e realizou sua primeira eleição geral."
+ },
+ "country:BWA": {
+  "generated_by": "claude (chat)",
+  "summary": "Botsuana é um país sem saída para o mar, na África Austral, com relevo plano e grande parte do território coberta pelo deserto de Calaári. Antes da independência, foi um protetorado britânico chamado Bechuanalândia, nome trocado ao se tornar independente, em 1966. Desde então, teve governos democráticos e eleições regulares, sem nunca sofrer golpe de Estado. Na época da independência, estava entre as nações mais pobres do mundo."
+ },
+ "country:CAF": {
+  "generated_by": "claude (chat)",
+  "summary": "A República Centro-Africana é um país do centro da África, cuja paisagem é formada sobretudo por savanas. No norte há uma zona saariana-sudanesa, e no sul há uma zona de floresta equatorial. Suas fronteiras atuais foram estabelecidas pela França, que governou o país como colônia a partir do fim do século XIX. Após a independência, em 1960, o país foi governado por líderes autocráticos, ou seja, com poder concentrado."
+ },
+ "country:CAN": {
+  "generated_by": "claude (chat)",
+  "summary": "O Canadá ocupa grande parte da América do Norte, estendendo-se do oceano Atlântico, a leste, até o Pacífico, a oeste, com o Ártico ao norte. Sua fronteira com os Estados Unidos é a mais longa fronteira terrestre do mundo. Antes da chegada dos europeus, o território já era habitado havia milênios por diversos povos aborígines. Em 1867, três colônias britânicas se uniram em uma confederação, e o país ganhou autonomia aos poucos em relação ao Reino Unido."
+ },
+ "country:CHE": {
+  "generated_by": "claude (chat)",
+  "summary": "A Suíça é uma república federal formada por 26 cantões, que são seus estados, e fica no centro da Europa, sem saída para o mar. Seu território se divide entre o Jura, o Planalto Suíço e os Alpes, e a população se concentra no planalto, onde ficam as maiores cidades. Zurique e Genebra são cidades globais e centros econômicos, e o país está entre os mais ricos do mundo. A Suíça tem longa história de neutralidade e não está em guerra internacional desde 1815."
+ },
+ "country:CHL": {
+  "generated_by": "claude (chat)",
+  "summary": "O Chile é um país da América do Sul que ocupa uma faixa costeira estreita, entre a cordilheira dos Andes e o Oceano Pacífico. Seu litoral é longo, e o território inclui ilhas como a Ilha de Páscoa, no Pacífico. A paisagem varia do deserto mais seco do mundo, o Atacama, no norte, a um clima mediterrâneo no centro e um clima alpino no sul, com neve, geleiras e fiordes (entradas do mar entre montanhas). O deserto do norte tem grande riqueza mineral, principalmente de cobre."
+ },
+ "country:CHN": {
+  "generated_by": "claude (chat)",
+  "summary": "A China é o maior país da Ásia Oriental, com paisagens bem variadas. No norte seco e frio há estepes (campos de vegetação baixa) e desertos, como o de Gobi, enquanto o sul é úmido e tem florestas subtropicais. A oeste, o terreno é de grande altitude, e o Himalaia e as montanhas Tian Shan formam fronteiras naturais com a Índia e a Ásia Central. É uma república popular socialista governada por um só partido, o Partido Comunista."
+ },
+ "country:CIV": {
+  "generated_by": "claude (chat)",
+  "summary": "A Costa do Marfim é um país da África Ocidental, com litoral no Oceano Atlântico. Seu nome em português vem dos exploradores portugueses que batizaram a região, mas o governo pediu que o país fosse chamado pelo nome francês, Côte d'Ivoire. Antes da colonização europeia, a região abrigava vários reinos e impérios, como o Reino Jamã e o Império de Congue. Tornou-se colônia francesa em 1893 e conquistou a independência em 1960."
+ },
+ "country:CMR": {
+  "generated_by": "claude (chat)",
+  "summary": "Os Camarões são um país da África Central, com litoral no Golfo da Guiné, parte do Oceano Atlântico. O país é chamado de \"África em miniatura\", pela sua diversidade geológica e cultural, e tem mais de 200 grupos linguísticos. Ele é conhecido por estilos musicais como o makossa e o bikutsi, e pela sua seleção de futebol. Seu território inclui praias, desertos, montanhas, florestas tropicais e savanas."
+ },
+ "country:COD": {
+  "generated_by": "claude (chat)",
+  "summary": "A República Democrática do Congo é um país da África Central, que entre 1971 e 1997 se chamou República do Zaire. Tem costa no Oceano Atlântico, a oeste. A população é formada por cerca de duzentos grupos étnicos, sobretudo da família banta, que reúne povos com línguas aparentadas. Entre as minorias importantes estão os mangbetu-azandes, os mongos e os lubas, e o francês é a língua oficial."
+ },
+ "country:COG": {
+  "generated_by": "claude (chat)",
+  "summary": "A República do Congo é um país da África Central, com costa no Oceano Atlântico, a oeste, e separado da vizinha RDC pelo rio Congo. A região foi dominada por povos bantos por pelo menos três mil anos, que criaram laços comerciais até a bacia do rio Congo. Foi colônia francesa e se tornou independente em 1960. Entre 1969 e 1992, foi um estado marxista-leninista, ou seja, de regime socialista, e depois passou a realizar eleições multipartidárias."
+ },
+ "country:COL": {
+  "generated_by": "claude (chat)",
+  "summary": "A Colômbia é uma república constitucional no noroeste da América do Sul, com litoral no Mar do Caribe e no Oceano Pacífico. É o único país sul-americano com acesso aos dois mares. Seu povo é muito diverso, pela mistura de descendentes de indígenas, espanhóis, africanos trazidos como escravizados e imigrantes europeus e do Oriente Médio. A maioria das cidades fica nos Andes, mas o território também inclui a floresta amazônica e os litorais do Caribe e do Pacífico."
+ },
+ "country:COM": {
+  "generated_by": "claude (chat)",
+  "summary": "As Comores são um país insular da África Austral, no norte do canal de Moçambique, na costa oriental da África. O arquipélago é formado por três grandes ilhas, Grande Comore, Mohéli e Anjouan, além de muitas ilhas pequenas. Por ser uma encruzilhada de civilizações, o país tem três línguas oficiais: comoriano, árabe e francês. A ilha de Maiote é reivindicada pelo país, mas nunca foi administrada por ele."
+ },
+ "country:CPV": {
+  "generated_by": "claude (chat)",
+  "summary": "Cabo Verde é um país arquipelágico formado por dez ilhas vulcânicas, no Oceano Atlântico central, ao largo da costa da África Ocidental. O arquipélago ficou desabitado até a chegada dos portugueses no século XV, e Ribeira Grande, na ilha de Santiago, foi a primeira povoação fundada ali. Por sua posição, o país virou entreposto, ou seja, ponto de troca, do comércio entre África, Europa e Américas, incluindo o tráfico de pessoas escravizadas. Com a queda desse tráfico e as secas recorrentes, a emigração foi estimulada."
+ },
+ "country:CRI": {
+  "generated_by": "claude (chat)",
+  "summary": "A Costa Rica é um país da América Central conhecido pela democracia estável, numa região marcada por instabilidade política. Sua economia, antes muito ligada à agricultura, hoje inclui finanças e ecoturismo, que é o turismo voltado à natureza. Muitas empresas estrangeiras operam nas Zonas Francas, áreas com incentivos fiscais, ou seja, redução de impostos. Nos últimos anos, o país enfrentou uma crise de liquidez, isto é, falta de dinheiro disponível, causada por dívidas crescentes."
+ },
+ "country:CUB": {
+  "generated_by": "claude (chat)",
+  "summary": "Cuba é um país insular do mar do Caribe, formado pela ilha de Cuba, pela Ilha da Juventude e por vários arquipélagos menores. Antes da colonização espanhola, no século XV, o território era habitado pelos povos ciboneis e taínos. Foi colônia da Espanha até a Guerra Hispano-Americana de 1898, quando passou a ser ocupada pelos Estados Unidos. Em 1902, ganhou uma independência apenas nominal, pois ficou na prática sob protetorado, isto é, sob forte controle, dos Estados Unidos."
+ },
+ "country:CYP": {
+  "generated_by": "claude (chat)",
+  "summary": "Chipre é uma ilha no leste do mar Mediterrâneo que faz parte da União Europeia desde 2004. Ali existem vestígios humanos muito antigos, como a aldeia neolítica de Choirokoitia, do período em que as pessoas passaram a cultivar a terra. Por sua posição estratégica, a ilha foi dominada por impérios como o assírio, o egípcio e o persa, além de romanos e venezianos. O domínio otomano durou mais de três séculos, e depois a ilha passou ao controle britânico."
+ },
+ "country:CZE": {
+  "generated_by": "claude (chat)",
+  "summary": "A Chéquia é um país sem litoral da Europa Central, formado pelas regiões históricas da Boêmia, da Morávia e de parte da Silésia. Seu relevo é em geral acidentado, e o clima é temperado. Durante séculos, suas terras fizeram parte do Sacro Império Romano-Germânico e depois da Monarquia dos Habsburgos. No século XIX, a região passou por forte industrialização, ou seja, crescimento das fábricas e da produção em larga escala. Depois da Primeira Guerra Mundial, parte dela integrou a Primeira República Checoslovaca, fundada em 1918."
+ },
+ "country:DEU": {
+  "generated_by": "claude (chat)",
+  "summary": "A Alemanha é um país da Europa Central, banhado ao norte pelo mar do Norte e pelo mar Báltico, com clima temperado. Os romanos já conheciam os povos germânicos antes do ano 100. Entre os séculos X e 1806, seus territórios formaram o centro do Sacro Império Romano-Germânico, que durou até essa data. No século XVI, o norte do país tornou-se o centro da Reforma Protestante, movimento que se separou da Igreja Católica. Depois da Segunda Guerra, o país foi dividido em dois estados e reunificado em 1990."
+ },
+ "country:DJI": {
+  "generated_by": "claude (chat)",
+  "summary": "O Djibuti é um pequeno país do nordeste da África, localizado a leste do golfo de Adem. Sua posição é estratégica, pois quem controlasse a área poderia controlar a passagem de navios entre o oceano Índico e o mar Mediterrâneo. O país quase não tem recursos naturais, e seu porto é o principal resultado dessa localização. Tornou-se independente da França em 1977, depois de ter sido colônia francesa com outros nomes."
+ },
+ "country:DMA": {
+  "generated_by": "claude (chat)",
+  "summary": "A Dominica é um país insular do Caribe, na região das Pequenas Antilhas, conhecido como Ilha Natureza por causa de sua beleza pouco alterada. É a mais nova ilha do arquipélago e ainda tem atividade vulcânica, vista na fonte termal Boiling Lake. Suas florestas tropicais montanhosas abrigam espécies raras de animais e plantas. O papagaio-imperial, ave nacional, aparece na bandeira. A economia depende fortemente do turismo e da agricultura."
+ },
+ "country:DNK": {
+  "generated_by": "claude (chat)",
+  "summary": "A Dinamarca é o país mais ao sul da Escandinávia, situado entre o mar do Norte e o mar Báltico, com terras baixas, áreas agrícolas e costas arenosas. Ela inclui a península da Jutlândia e um arquipélago de mais de mil ilhas. O reino também abrange as Ilhas Feroé e a Groenlândia, que administram grande parte de seus próprios assuntos. O reino dinamarquês começou a se formar por volta do século VIII, na época dos vikings. Em 1849, uma constituição encerrou a monarquia absoluta, sistema em que o rei tinha poder total."
+ },
+ "country:DOM": {
+  "generated_by": "claude (chat)",
+  "summary": "A República Dominicana é uma nação na ilha de Hispaniola, no Caribe, dividida com o Haiti, que ocupa a parte ocidental. Os povos taínos habitavam a região desde o século VI. Em 1492, Cristóvão Colombo desembarcou na ilha, e ali surgiu o primeiro assentamento europeu permanente na América. Depois de três séculos de domínio espanhol, o país tornou-se independente em 1821. Após a Guerra de Independência Dominicana, em 1844, o país viveu um conflito interno que durou 72 anos."
+ },
+ "country:DZA": {
+  "generated_by": "claude (chat)",
+  "summary": "A Argélia é um país da África do Norte, parte do Magrebe, região do noroeste africano. Sua história é longa e marcada por muitos impérios, como os de romanos, otomanos e o império colonial francês. Os berberes são geralmente considerados os primeiros habitantes. Depois da conquista árabe, a maioria dos habitantes adotou a identidade árabe, mas a população tem origem mista, com berberes, árabes, turcos e africanos subsaarianos. O país é considerado uma potência regional."
+ },
+ "country:ECU": {
+  "generated_by": "claude (chat)",
+  "summary": "O Equador é uma república democrática da América do Sul, banhada pelo oceano Pacífico, e é cortada ao meio pela linha do Equador. Seu território inclui as ilhas Galápagos, famosas por suas espécies endêmicas, ou seja, que existem apenas ali. A principal língua é o espanhol, mas comunidades nativas têm idiomas oficiais como o quíchua e o shuar. O centro histórico de Quito é considerado o mais bem preservado e menos alterado da América Latina, e é Patrimônio da Humanidade desde 1970."
+ },
+ "country:EGY": {
+  "generated_by": "claude (chat)",
+  "summary": "O Egito fica entre o nordeste da África e o sudoeste da Ásia, ligado pela Península do Sinai, e tem uma das histórias mais longas do mundo. O Egito Antigo é considerado um berço da civilização, pois ali surgiram cedo a escrita, a agricultura e o governo central. Monumentos como a Necrópole de Gizé e sua Grande Esfinge atraem pesquisadores e turistas. A cultura do país incorpora influências de gregos, persas, romanos, árabes e otomanos. Entre os séculos XII e XVI, o Egito foi uma grande potência econômica e militar."
+ },
+ "country:ERI": {
+  "generated_by": "claude (chat)",
+  "summary": "A Eritreia é um país do Chifre da África, região em forma de chifre no leste do continente, com litoral extenso no mar Vermelho. É um país multiétnico, com nove grupos étnicos reconhecidos, que falam sobretudo línguas da família afro-asiática. A maioria das pessoas segue o cristianismo ou o islamismo. O nome do país vem do nome grego do mar Vermelho. O antigo Reino de Axum, que cobriu grande parte do território, adotou o cristianismo em meados do século IV."
+ },
+ "country:ESP": {
+  "generated_by": "claude (chat)",
+  "summary": "A Espanha fica principalmente na Península Ibérica, na Europa, e inclui as ilhas Canárias, perto da África, e as Baleares, no Mediterrâneo. Seus enclaves de Ceuta e Melilla, territórios encravados no norte da África, fazem dela o único país europeu com fronteira terrestre com um país africano. Os humanos chegaram à península há cerca de 35 mil anos. Culturas ibéricas se desenvolveram ali junto com povos fenícios, gregos, celtas e cartagineses, até o domínio romano. A região era então chamada de Hispânia, nome derivado de uma palavra fenícia."
+ },
+ "country:EST": {
+  "generated_by": "claude (chat)",
+  "summary": "A Estônia é um dos três países bálticos, no norte da Europa, formado por uma parte continental e um grande arquipélago no mar Báltico. Faz parte da União Europeia desde 2004 e da OTAN desde o mesmo ano. Seu idioma, o estoniano, pertence ao grupo fino-úgrico, o mesmo do finlandês, e é um dos poucos idiomas oficiais da União Europeia de origem não indo-europeia. O nome do país vem do latim medieval e foi registrado pelo historiador romano Tácito, que descreveu o povo dos éstios."
+ },
+ "country:ETH": {
+  "generated_by": "claude (chat)",
+  "summary": "A Etiópia é um país encravado no Chifre da África, sem acesso ao mar, e está entre os mais antigos do mundo. Ela manteve sua independência de forma contínua, e sua dinastia real tem raízes no século X a.C. Durante a Conferência de Berlim, quando a África foi dividida entre potências europeias, foi um dos dois únicos países que mantiveram a independência. Em 1974, a dinastia liderada por Haile Selassie foi deposta, e desde então o país é um Estado laico, isto é, sem religião oficial."
+ },
+ "country:FIN": {
+  "generated_by": "claude (chat)",
+  "summary": "A Finlândia é um país nórdico do norte da Europa, situado na região da Fino-Escandinávia. Sua língua materna, o finlandês, pertence ao grupo fino-úgrico e é parente próximo do estoniano. O sueco é a segunda língua oficial, falada como língua nativa por uma minoria. Depois de fazer parte da Suécia e de ser um grão-ducado autônomo do Império Russo, o país declarou independência em 1917. Hoje faz parte da União Europeia e da zona do euro."
+ },
+ "country:FJI": {
+  "generated_by": "claude (chat)",
+  "summary": "Fiji é um país insular da Oceania, formado por centenas de ilhas no oceano Pacífico. A maioria delas surgiu de atividade vulcânica que começou há cerca de 150 milhões de anos. Foi habitada por povos austronésios e depois melanésios, com influências polinésias. Foi colônia britânica até 1970, quando conquistou a independência. Desde então, passou por golpes de Estado, isto é, tomadas do poder pela força, como o de 2006, quando o comodoro Frank Bainimarama assumiu o governo."
+ },
+ "country:FRA": {
+  "generated_by": "claude (chat)",
+  "summary": "A França é um Estado unitário da Europa Ocidental, ou seja, governado por um único governo central para todo o território. Além da parte europeia, tem ilhas e territórios de ultramar em outros continentes. Seu território metropolitano é chamado às vezes de Hexágono, por causa do formato geométrico. Por cerca de meio milênio, o país teve grande influência econômica, cultural, militar e política na Europa e no mundo."
+ },
+ "country:FSM": {
+  "generated_by": "claude (chat)",
+  "summary": "A Micronésia, ou Estados Federados da Micronésia, é um país insular da Oceania, formado por cerca de 607 ilhas espalhadas pelo arquipélago das Carolinas, no oceano Pacífico. É dividida em quatro estados: Chuuk, Kosrae, Yap e Pohnpei. Depois de ser administrada pelos Estados Unidos em nome da ONU, adotou uma constituição em 1979 e alcançou a independência em 1986. Mantém uma livre associação com os Estados Unidos, que cuidam de sua defesa."
+ },
+ "country:GAB": {
+  "generated_by": "claude (chat)",
+  "summary": "O Gabão é um país da costa equatorial oeste da África, banhado pelo Oceano Atlântico e pelo golfo da Guiné. Foi colônia francesa e tornou-se independente em 1960. No início dos anos 1990, adotou uma constituição nova e democrática. Seus recursos naturais abundantes e os investimentos estrangeiros ajudaram o país a se tornar um dos mais prósperos da região."
+ },
+ "country:GBR": {
+  "generated_by": "claude (chat)",
+  "summary": "O Reino Unido é um país insular localizado em frente à costa noroeste da Europa, formado pela ilha da Grã-Bretanha e pela parte nordeste da ilha da Irlanda. Ele é uma união política de quatro países: Escócia, Inglaterra, Irlanda do Norte e País de Gales. O governo segue um sistema parlamentar e o país é uma monarquia constitucional, na qual o rei é chefe de Estado. Ele é ligado à França pelo Eurotúnel, um túnel ferroviário."
+ },
+ "country:GEO": {
+  "generated_by": "claude (chat)",
+  "summary": "A Geórgia é um país transcontinental, ou seja, que fica em dois continentes, situado entre a Europa Oriental e a Ásia Ocidental, à beira do mar Negro. É uma república unitária, com governo eleito por meio de democracia representativa. Nos primeiros séculos, reinos como a Cólquida e a Ibéria adotaram o cristianismo no início do século IV. Seu auge político aconteceu nos séculos XI e XII, sob o rei Davi IV e a rainha Tamara I. No início do século XIX, o país foi anexado pelo Império Russo."
+ },
+ "country:GHA": {
+  "generated_by": "claude (chat)",
+  "summary": "Gana é um país da África Ocidental, banhado pelo golfo da Guiné. Seu nome significa guerreiro e foi escolhido para lembrar o antigo Império do Gana. Antes do contato com os europeus, o comércio de ouro entre os povos acãs e outros estados africanos floresceu. Em 1957, o país tornou-se a primeira nação africana a conquistar a independência do colonialismo europeu. É um dos maiores produtores de cacau do mundo e abriga o Lago Volta, o maior lago artificial do mundo em superfície."
+ },
+ "country:GIN": {
+  "generated_by": "claude (chat)",
+  "summary": "A Guiné é um país da África Ocidental com costa no oceano Atlântico. Tem muitos minerais, como bauxita, diamantes, ouro e alumínio, e sua economia depende da agricultura e da mineração. O francês é a língua oficial, usada nas escolas e na administração, mas cada uma das vinte e quatro tribos tem a sua própria língua. Em 2014, o país foi devastado pela epidemia de ebola, doença grave que também atingiu a Libéria e a Serra Leoa."
+ },
+ "country:GMB": {
+  "generated_by": "claude (chat)",
+  "summary": "A Gâmbia é um país da África Ocidental que se estende ao longo do curso inferior do rio Gâmbia, com saída para o Oceano Atlântico. Nos séculos IX e X, comerciantes árabes muçulmanos negociavam com a região, e em 1455 os portugueses foram os primeiros europeus a chegar. Tornou-se independente do Reino Unido em 1965, depois de ser colônia britânica. Entre 1982 e 1989, esteve unida ao Senegal sob o nome de Senegâmbia. Sua economia se baseia na agricultura, na pecuária, na pesca e, principalmente, no turismo."
+ },
+ "country:GNB": {
+  "generated_by": "claude (chat)",
+  "summary": "A Guiné-Bissau é um país da África Ocidental que já fez parte do Reino de Gabu e do Império do Mali. No século XIX, a região foi colonizada e passou a ser chamada de Guiné Portuguesa. Após a independência, declarada em 1973 e reconhecida em 1974, foi a primeira colônia portuguesa na África a ter a independência reconhecida por Portugal. O país tem histórico de instabilidade política, e a grande maioria da população fala o kriol, língua crioula baseada no português."
+ },
+ "country:GNQ": {
+  "generated_by": "claude (chat)",
+  "summary": "A Guiné Equatorial é um país da África Central formado por um território continental e várias ilhas no golfo da Guiné. Desde meados dos anos 1990, tornou-se um dos maiores produtores de petróleo da África subsaariana, ao sul do deserto do Saara. Mesmo assim, a riqueza é distribuída de forma muito desigual, e poucas pessoas se beneficiaram do petróleo. Segundo a ONU, menos da metade da população tem acesso à água potável."
+ },
+ "country:GRC": {
+  "generated_by": "claude (chat)",
+  "summary": "A Grécia é um país do sul da Europa, situado num cruzamento entre Europa, Ásia, Oriente Médio e África. Cerca de oitenta por cento de seu território é montanhoso, e o país tem muitas ilhas espalhadas pelo mar Egeu e pelo mar Jônico. A Grécia moderna tem raízes na Grécia Antiga, considerada o berço da civilização ocidental. Foi lá que surgiram a democracia, a filosofia ocidental, os Jogos Olímpicos e as artes cênicas, incluindo a tragédia e a comédia."
+ },
+ "country:GRD": {
+  "generated_by": "claude (chat)",
+  "summary": "Granada é um país do Caribe formado pela ilha de mesmo nome e pela metade sul das ilhas Granadinas, entre as quais está Carriacou. É conhecida como a Ilha das Especiarias por causa de sua produção de noz-moscada, da qual é um dos maiores exportadores do mundo. Seu pássaro nacional, a pomba-de-granada, está na lista de espécies em perigo crítico de extinção."
+ },
+ "country:GTM": {
+  "generated_by": "claude (chat)",
+  "summary": "A Guatemala é um país da América Central cujo nome vem do náuatle e significa lugar de muitas árvores. É uma democracia representativa, organizada em 22 departamentos, e sua economia é a maior da região centro-americana. O relevo montanhoso, com altitudes que vão do nível do mar a mais de quatro mil metros, cria climas muito variados. Assim, o país abriga ecossistemas que vão dos manguezais do Pacífico às florestas de montanha."
+ },
+ "country:GUY": {
+  "generated_by": "claude (chat)",
+  "summary": "A Guiana é um país do norte da América do Sul, e sua região é conhecida como terra de muitas águas, por causa de rios como o Essequibo, o Berbice e o Demerara. Foi colonizada pelos neerlandeses antes de passar ao controle britânico no fim do século XVIII. Sua economia era baseada em plantações até os anos 1950, e o país conquistou a independência em 1966. É a única nação sul-americana que tem o inglês como idioma oficial, embora a maioria da população fale o crioulo guianense."
+ },
+ "country:HND": {
+  "generated_by": "claude (chat)",
+  "summary": "Honduras é um país da América Central com terreno muito acidentado, formado por montanhas, planaltos, vales profundos e planícies férteis. Antes da chegada dos europeus, abrigou culturas indígenas importantes, como a dos maias. No século XVI, a Espanha conquistou e colonizou grande parte do território, e o idioma espanhol tornou-se predominante. O país tornou-se independente em 15 de setembro de 1821. Sua grande biodiversidade inclui milhares de espécies de plantas, aves e mamíferos."
+ },
+ "country:HRV": {
+  "generated_by": "claude (chat)",
+  "summary": "A Croácia é um país europeu dos Balcãs, banhado a oeste pelo mar Adriático. Durante a Segunda Guerra Mundial, boa parte de seu território foi incorporada ao Estado Independente da Croácia, um governo apoiado pelos nazistas. Depois da guerra, o país tornou-se parte da Iugoslávia, mas declarou independência em 1991, seguida de uma guerra que durou quatro anos. Hoje é membro da União Europeia, desde 2013, e é classificada pelo Banco Mundial como um país de alta renda."
+ },
+ "country:HTI": {
+  "generated_by": "claude (chat)",
+  "summary": "O Haiti ocupa a parte ocidental da ilha de Hispaniola, no Caribe, e antes da chegada dos europeus era habitado pelos indígenas taínos. Em 1697, o oeste da ilha foi cedido à França, que fundou plantações de cana-de-açúcar trabalhadas por escravos trazidos da África. Essa colônia chegou a ser uma das mais ricas do mundo. Durante a Revolução Francesa, pessoas escravizadas e negras livres iniciaram a Revolução Haitiana, de 1791 a 1804, liderada por Toussaint Louverture, ex-escravo e general."
+ },
+ "country:HUN": {
+  "generated_by": "claude (chat)",
+  "summary": "A Hungria é um país da Europa Central, situado na Bacia dos Cárpatos, e é membro da União Europeia, da OTAN e do espaço Schengen, área de livre circulação entre países europeus. Seu idioma, o húngaro, é a língua não indo-europeia mais falada na Europa. O reino húngaro foi fundado no fim do século IX, e no ano 1000 Estêvão I subiu ao trono e converteu o país ao cristianismo. Após o Tratado de Trianon, em 1920, que definiu suas fronteiras atuais, o país perdeu grande parte de seu território."
+ },
+ "country:IDN": {
+  "generated_by": "claude (chat)",
+  "summary": "A Indonésia é o maior arquipélago do mundo, com milhares de ilhas entre o Sudeste Asiático e a Austrália. Por estar entre dois continentes, Ásia e Oceania, é considerada uma nação transcontinental. O país é uma república, em que o poder legislativo e o presidente são eleitos por sufrágio universal. Desde os séculos VI e VII, o arquipélago tem grande importância no comércio, quando o reino de Srivijaya negociava com a China e a Índia. É um dos países de maior biodiversidade do mundo."
+ },
+ "country:IND": {
+  "generated_by": "claude (chat)",
+  "summary": "A Índia é um país da Ásia Meridional, ou seja, do sul do continente asiático. Os humanos modernos chegaram ao subcontinente indiano há cerca de 55 mil anos. A Civilização do Vale do Indo surgiu no terceiro milênio a.C., nas margens do rio Indo. Depois de 500 a.C., formou-se o sistema de castas, de caráter hereditário, que dividia a sociedade pelo nascimento. Quatro grandes religiões se originaram no país: hinduísmo, budismo, jainismo e siquismo."
+ },
+ "country:IRL": {
+  "generated_by": "claude (chat)",
+  "summary": "A Irlanda é um Estado soberano da Europa que ocupa cerca de cinco sextos da ilha de mesmo nome. É uma república constitucional e uma democracia parlamentar, com um presidente eleito como chefe de Estado. É considerada um país desenvolvido, com ótimas posições em índices de democracia e de liberdade de imprensa. O Estado moderno foi fundado em 1922 como um domínio, ou seja, um território com certa autonomia dentro do Império Britânico, após a guerra de independência irlandesa."
+ },
+ "country:IRN": {
+  "generated_by": "claude (chat)",
+  "summary": "O Irã, antes conhecido como Pérsia, é um país da Ásia Ocidental, e sua história começa por volta de 2800 a.C., com o reino de Elam. O Império Aquemênida, fundado por Ciro, o Grande, em 550 a.C., chegou a ocupar grandes partes do mundo antigo, do vale do Indo até a Trácia. Esse império entrou em colapso em 330 a.C., após as conquistas de Alexandre, o Grande. Mais tarde, o Império Sassânida, fundado em 224 d.C., transformou o país numa das principais potências da época."
+ },
+ "country:IRQ": {
+  "generated_by": "claude (chat)",
+  "summary": "O Iraque é um país do Oriente Médio, com terras férteis formadas pelos rios Tigre e Eufrates. A região entre eles, chamada Mesopotâmia, é conhecida como o berço da civilização, onde a humanidade começou a escrever, criar leis e viver em cidades. Ali surgiram impérios antigos como o Acádio, o Sumério, o Assírio e o Babilônico. Depois, o território fez parte do Império Otomano e ficou sob controle britânico."
+ },
+ "country:ISL": {
+  "generated_by": "claude (chat)",
+  "summary": "A Islândia é um país nórdico formado por uma grande ilha no Atlântico Norte e algumas ilhas menores. Por estar sobre a dorsal mesoatlântica, uma cordilheira no fundo do oceano, tem forte atividade vulcânica e calor geotérmico, vindo do interior da Terra. O interior é um planalto com campos de areia, montanhas e geleiras. Até o século XX, a população dependia fortemente da pesca e da agricultura, e entre 1262 e 1918 o país fez parte das monarquias norueguesa e dinamarquesa."
+ },
+ "country:ISR": {
+  "generated_by": "claude (chat)",
+  "summary": "Israel é um país do Oriente Médio, à beira do Mediterrâneo, com paisagens variadas em um território pequeno. Suas leis básicas o definem como Estado judeu e democrático, e é o único país do mundo de maioria judaica. Em 1948, o estabelecimento do Estado de Israel foi declarado, tornando-o independente do controle britânico. Desde então, travou várias guerras com os Estados árabes vizinhos, durante as quais ocupou outros territórios."
+ },
+ "country:ITA": {
+  "generated_by": "claude (chat)",
+  "summary": "A Itália é uma república parlamentar do centro-sul da Europa, que inclui a península Itálica e as ilhas da Sicília e da Sardenha. Roma foi, por séculos, o centro político e religioso da civilização ocidental, como sede do Império Romano. Após invasões de povos germânicos, bizantinos e normandos, o país tornou-se berço do Renascimento, um movimento intelectual muito influente na Europa."
+ },
+ "country:JAM": {
+  "generated_by": "claude (chat)",
+  "summary": "A Jamaica é um país insular do mar do Caribe, formado pela terceira maior ilha das Grandes Antilhas. Seu nome vem da língua dos taínos, povo indígena que a chamava de Xaymaca, a terra da madeira e da água. Após ser colônia espanhola, a ilha passou ao domínio britânico e só se tornou independente em 1962. Muitos jamaicanos vivem no exterior, e a economia depende fortemente do turismo."
+ },
+ "country:JOR": {
+  "generated_by": "claude (chat)",
+  "summary": "A Jordânia é um país do Oriente Médio, na margem leste do rio Jordão, em um ponto de encontro entre Ásia, África e Europa. A região é habitada desde o período Paleolítico, a Idade da Pedra, e teve reinos, impérios romanos e otomanos. Depois da partilha do Império Otomano, o emirado virou protetorado britânico, ou seja, território sob proteção de outro país. Hoje é uma monarquia constitucional, em que o rei mantém amplos poderes executivos e legislativos."
+ },
+ "country:JPN": {
+  "generated_by": "claude (chat)",
+  "summary": "O Japão é um arquipélago da Ásia Oriental, com destaque para as ilhas Honshu, Hokkaido, Kyushu e Shikoku. A maior parte das ilhas é montanhosa e tem muitos vulcões, como o Monte Fuji. A influência do resto do mundo, seguida de longos períodos de isolamento, marcou a história do país. Desde 1947, é uma monarquia constitucional, com um imperador e um parlamento eleito, e tem uma das maiores economias do mundo."
+ },
+ "country:KAZ": {
+  "generated_by": "claude (chat)",
+  "summary": "O Cazaquistão é um país da Ásia Central, com uma pequena parte na Europa, e o maior sem costa marítima do mundo. O terreno inclui planícies, estepes, desertos e montanhas nevadas. Por muito tempo, o território foi habitado por tribos nômades, até que Gengis Khan o ocupou no século XIII. Por volta do século XVI, os cazaques formaram um grupo étnico próprio, dividido em três jüz, ou ramos ancestrais."
+ },
+ "country:KEN": {
+  "generated_by": "claude (chat)",
+  "summary": "O Quênia é um país da África Oriental, situado na linha do equador, com costa no oceano Índico. Seu nome vem do Monte Quênia, a segunda montanha mais alta da África, com três picos cobertos de neve. Há savanas ricas em vida selvagem, áreas áridas no nordeste e florestas no oeste. O país é famoso por seus safáris e por parques nacionais como o Masai Mara e o Tsavo-Oeste."
+ },
+ "country:KGZ": {
+  "generated_by": "claude (chat)",
+  "summary": "O Quirguistão é um país montanhoso da Ásia Central, que fez parte da antiga União Soviética. Seu terreno isolado ajudou a preservar uma cultura milenar, apesar de ficar na Rota da Seda, uma antiga rota comercial. Ele só alcançou a condição de Estado soberano após a dissolução da União Soviética, em 1991. Hoje é uma república parlamentar que ainda enfrenta conflitos étnicos, revoltas populares e crises políticas."
+ },
+ "country:KHM": {
+  "generated_by": "claude (chat)",
+  "summary": "O Camboja é um país do Sudeste Asiático, no sul da península da Indochina. O budismo é a religião oficial, praticada por cerca de 95% dos cambojanos. Entre os grupos minoritários estão vietnamitas, chineses e chams, além de outras trinta tribos. Em 802, Jaiavarmã II declarou-se rei, início do Império Quemer, que permitiu a construção de templos como Angkor Wat."
+ },
+ "country:KIR": {
+  "generated_by": "claude (chat)",
+  "summary": "Kiribati é um país insular da Oceania, formado por 33 ilhas, atóis e recifes espalhados pelo centro do oceano Pacífico. Atóis são anéis de coral que cercam uma lagoa. É o único país do mundo com territórios nos quatro hemisférios da Terra. Por causa do fuso horário, é o primeiro país do mundo a mudar de ano, na ilha de Quiritimati."
+ },
+ "country:KNA": {
+  "generated_by": "claude (chat)",
+  "summary": "São Cristóvão e Neves é uma federação de duas ilhas principais, no Caribe, nas ilhas de Barlavento. É o menor Estado soberano das Américas. A ilha de São Cristóvão recebeu a primeira colônia britânica e a primeira francesa do Caribe, daí o nome de colônia-mãe das Índias Ocidentais. A ilha de Neves fica bem perto, separada por um estreito raso chamado The Narrows."
+ },
+ "country:KOR": {
+  "generated_by": "claude (chat)",
+  "summary": "A Coreia do Sul é um país do Leste Asiático, na metade sul da península Coreana, cercado por cerca de três mil ilhas. Sua única fronteira terrestre é com a Coreia do Norte, com quem formou um só país até 1945. É uma das civilizações mais antigas do mundo, marcada por muitas guerras e invasões chinesas e japonesas. Após a república moderna, de 1948, o país conviveu com as marcas da Guerra da Coreia e com governos autoritários."
+ },
+ "country:KWT": {
+  "generated_by": "claude (chat)",
+  "summary": "O Kuwait é um emirado árabe, ou seja, um território governado por um emir, na costa noroeste do golfo Pérsico. Seu nome significa, em árabe, fortaleza construída perto da água. Grandes campos de petróleo foram descobertos na década de 1930, e a indústria cresceu após a independência, em 1961. Em 1990, o Iraque invadiu e anexou o país, até uma intervenção militar dos Estados Unidos encerrar a ocupação."
+ },
+ "country:LAO": {
+  "generated_by": "claude (chat)",
+  "summary": "O Laos é um país do Sudeste Asiático, situado na Indochina. Cerca de sessenta por cento da população é de laocianos, sobretudo nas planícies, e o país é multiétnico. Depois do reino de Lan Xang, do século XIV ao XVIII, e do domínio francês, o movimento comunista Pathet Lao chegou ao poder em 1975. Atualmente, é uma república socialista de partido único."
+ },
+ "country:LBN": {
+  "generated_by": "claude (chat)",
+  "summary": "O Líbano é um país à beira do mar Mediterrâneo, que liga a Ásia Ocidental à Europa. Ali surgiram antigas civilizações, como a dos fenícios, uma cultura marítima que floresceu por quase 2500 anos. Após a Primeira Guerra Mundial, o país ficou sob mandato, ou seja, administração francesa, e ganhou independência em 1943."
+ },
+ "country:LBR": {
+  "generated_by": "claude (chat)",
+  "summary": "A Libéria é uma república presidencialista da África Ocidental, de clima quente e equatorial. É um dos dois países da África Subsaariana, junto com a Etiópia, sem raízes na colonização europeia. Foi fundada por ex-escravos americanos libertos, com ajuda da organização privada American Colonization Society, entre 1821 e 1822. Escravos libertos de navios negreiros também foram levados para lá, em vez de voltarem à terra de origem."
+ },
+ "country:LBY": {
+  "generated_by": "claude (chat)",
+  "summary": "A Líbia é um país do norte da África, na região do Magrebe, com costa no mar Mediterrâneo. Possui as maiores reservas comprovadas de petróleo da África, de cerca de 48,4 bilhões de barris. Sua produção, porém, oscila por causa de crises internas. Em 2011, após uma guerra civil e uma intervenção militar liderada pela OTAN, aliança militar ocidental, o governo de Muamar Gadafi caiu com a morte do líder."
+ },
+ "country:LCA": {
+  "generated_by": "claude (chat)",
+  "summary": "Santa Lúcia é um país insular das Pequenas Antilhas, no Caribe, cuja história foi disputada por potências europeias. Franceses e ingleses disputaram a ilha por cerca de 150 anos, até o Tratado de Paris, de 1814, dar a ilha à Grã-Bretanha. Sua economia se baseou no cultivo de cana-de-açúcar e, depois, no cacau, com frutas como a banana. A presença francesa deixou marcas no idioma local, um patoá, mistura de dialetos africanos com o francês."
+ },
+ "country:LIE": {
+  "generated_by": "claude (chat)",
+  "summary": "Liechtenstein é um principado, ou seja, um território governado por um príncipe, encravado nos Alpes. A língua falada desde tempos antigos é o alemão, e a mesma família governa o território desde o século XV. É um dos países mais ricos do mundo e tem um forte centro financeiro. Já foi citado como paraíso fiscal, mas hoje não consta em listas oficiais de países não cooperantes."
+ },
+ "country:LKA": {
+  "generated_by": "claude (chat)",
+  "summary": "O Sri Lanka é um país insular asiático, ao largo da extremidade sul do subcontinente indiano. Sua história documentada tem mais de 3 000 anos, e o país era chamado de Taprobana na Antiguidade. Por seus portos profundos, teve grande importância estratégica desde a antiga Rota da Seda até a Segunda Guerra Mundial. É diverso em religiões, etnias e línguas, e encerrou uma guerra civil de trinta anos em 2009."
+ },
+ "country:LSO": {
+  "generated_by": "claude (chat)",
+  "summary": "O Lesoto é um pequeno reino montanhoso da África Austral, encravado na África do Sul e sem saída para o mar. Antes chamado de Basutolândia, é um dos países etnicamente mais homogêneos da África, com 99% da população do grupo soto. A economia se apoia na agricultura e na criação de ovelhas, em montanhas que passam de 3 mil metros. Muitos trabalham em minas e fábricas sul-africanas, e o dinheiro enviado por eles equivale a 26% do PIB, a produção total do país."
+ },
+ "country:LTU": {
+  "generated_by": "claude (chat)",
+  "summary": "A Lituânia é um país europeu, uma das três repúblicas bálticas, que integra a União Europeia. Hoje é um país desenvolvido, com bons indicadores sociais e um índice de desenvolvimento humano elevado. Entre seus desafios está o crescimento natural negativo, ou seja, nascem menos pessoas do que morrem."
+ },
+ "country:LUX": {
+  "generated_by": "claude (chat)",
+  "summary": "Luxemburgo é um pequeno país sem litoral da Europa Ocidental, governado como grão-ducado, uma monarquia constitucional. Sua cultura está muito ligada aos vizinhos franceses e alemães. O luxemburguês é a única língua nacional, mas o francês e o alemão também são usados em assuntos administrativos e judiciais. O país abriga instituições da União Europeia e tem uma economia avançada."
+ },
+ "country:LVA": {
+  "generated_by": "claude (chat)",
+  "summary": "A Letônia é um país do norte da Europa e uma das três repúblicas bálticas, com costa arenosa no mar Báltico. As florestas cobrem quase metade do território, o que favorece o turismo ecológico, como em Sigulda, cercada de cavernas e corredeiras. Um bairro histórico, com construções medievais e prédios art nouveau, é patrimônio da humanidade. Ex-república soviética, o país reconquistou a independência em 1990."
+ },
+ "country:MAR": {
+  "generated_by": "claude (chat)",
+  "summary": "O Marrocos é um país do norte da África, na região do Magrebe, banhado pelo Mediterrâneo ao norte e pelo Atlântico a oeste. Seu relevo tem um interior montanhoso, grandes desertos e um longo litoral. Desde 788, quando Idris I fundou o primeiro Estado marroquino, o país foi governado por dinastias próprias. Em 1912, o território foi dividido em protetorados francês e espanhol, e recuperou a independência em 1956."
+ },
+ "country:MCO": {
+  "generated_by": "claude (chat)",
+  "summary": "Mônaco é um principado e microestado ao sul da França, à beira do mar Mediterrâneo. Ele é governado há mais de sete séculos pela Casa de Grimaldi, em uma monarquia constitucional. Seus habitantes nativos, os monegascos, são minoria no próprio país. No fim do século XIX, um casino e uma ferrovia impulsionaram a economia, e o país virou destino turístico."
+ },
+ "country:MDA": {
+  "generated_by": "claude (chat)",
+  "summary": "A Moldávia é um país da Europa Oriental, sem costa marítima. Em 1991, a então república soviética declarou independência da União Soviética. A região da Transnístria, a leste do rio Dniestre, declarou independência própria e governa-se de forma autônoma desde a década de 1990, embora seja reconhecida como parte da Moldávia por todos os países-membros da ONU. Os serviços dominam a economia, mas o país ainda é o mais pobre da Europa."
+ },
+ "country:MDG": {
+  "generated_by": "claude (chat)",
+  "summary": "Madagascar é um país insular do oceano Índico, formado pela maior ilha da África. Há cerca de 88 milhões de anos, a ilha se separou da Índia, e assim seus animais e plantas evoluíram isolados. Mais de 90% de sua vida selvagem não existe em nenhum outro lugar, o que a torna um hotspot, ou seja, um ponto de alta biodiversidade. Ameaças incluem o crescimento humano e o sapo-cururu recém-descoberto, que pode prejudicar a biodiversidade."
+ },
+ "country:MDV": {
+  "generated_by": "claude (chat)",
+  "summary": "As Maldivas são um pequeno país insular do oceano Índico, formado por mais de mil ilhas agrupadas em 26 atóis. Atol é um anel de corais que envolve uma lagoa. O clima é tropical e úmido, e o Islã é a religião predominante e obrigatória. O país foi colônia portuguesa, holandesa e britânica, e obteve independência em 1965. É o menor país da Ásia."
+ },
+ "country:MEX": {
+  "generated_by": "claude (chat)",
+  "summary": "O México é uma federação de 31 estados, localizada na América do Norte, com litoral no oceano Pacífico e no golfo do México. Antes dos europeus, culturas como as dos olmecas, maias e astecas se tornaram civilizações avançadas. Em 1521, a Espanha conquistou o território e o administrou como Vice-Reino da Nova Espanha, até a independência, reconhecida em 1821. Com a segunda maior economia da América Latina, o país fica atrás apenas do Brasil."
+ },
+ "country:MHL": {
+  "generated_by": "claude (chat)",
+  "summary": "As Ilhas Marshall são um país independente da Micronésia, formado por atóis, que mantém livre associação com os Estados Unidos. Os americanos são responsáveis pela segurança e pela defesa do país. Seu povo é formado, em grande parte, por marshallinos étnicos, em sua maioria pentecostais. Os idiomas oficiais são o inglês e o marshallês, e o nome do país vem do explorador britânico John Marshall."
+ },
+ "country:MKD": {
+  "generated_by": "claude (chat)",
+  "summary": "A Macedônia do Norte é um país sem saída para o mar, na península Balcânica, no sudeste da Europa. Em 1991 declarou independência da Iugoslávia e, em 1993, entrou na ONU sob nome provisório, devido a uma disputa com a Grécia. Em 2018, o acordo de Prespa previu a mudança do nome do país, e em 2019 o parlamento aprovou a alteração. Assim, encerrou-se uma longa disputa sobre o nome."
+ },
+ "country:MLI": {
+  "generated_by": "claude (chat)",
+  "summary": "O Mali é um país da África Ocidental, sem saída para o oceano, e rico em ouro, urânio e sal. Sua região sul, onde vive a maioria da população, fica perto dos rios Níger e Senegal. O território já abrigou impérios que controlavam o comércio transaariano, como o do Mali, que deu nome ao país. Depois de um período sob domínio francês, o país tornou-se independente em 1960, e um golpe, em 1991, levou a um sistema com vários partidos."
+ },
+ "country:MLT": {
+  "generated_by": "claude (chat)",
+  "summary": "Malta é um país insular do sul da Europa, formado por um arquipélago no mar Mediterrâneo. Seu idioma nacional é o maltês, e o inglês é cooficial. Por influência dos impérios Romano e Britânico, é um país anglo-latino, com elementos ingleses e latinos. Por sua posição, é um dos países mais estratégicos da Europa e para a OTAN, aliança militar ocidental."
+ },
+ "country:MMR": {
+  "generated_by": "claude (chat)",
+  "summary": "Myanmar, antes chamado de Birmânia, é um país do sul da Ásia continental, com costa no mar de Andamão e no golfo de Bengala. Tornou-se independente do Reino Unido em 1948, com o nome de União da Birmânia. Em 1989, um regime militar anunciou o nome União de Myanmar, reconhecido pela ONU e pela União Europeia. O sistema político segue sob controle estrito de um governo militar."
+ },
+ "country:MNE": {
+  "generated_by": "claude (chat)",
+  "summary": "Montenegro é uma pequena república montanhosa nos Balcãs, no sudeste da Europa, com costa no mar Adriático. Fez parte da antiga Iugoslávia e, depois, da Sérvia e Montenegro. Em 2006, um referendo mostrou que 55,5% dos eleitores queriam a independência, e o parlamento a declarou. Em 2018, o país negociava sua entrada na União Europeia, após candidatura aceita em 2010."
+ },
+ "country:MNG": {
+  "generated_by": "claude (chat)",
+  "summary": "A Mongólia é um país sem litoral da Ásia Oriental, com estepes, montanhas e o deserto de Gobi ao sul. Em 1206, Gengis Cã fundou o Império Mongol, o maior império contíguo da história. Seu neto Cublai Cã conquistou a China e estabeleceu a dinastia Yuan. No século XVI, o budismo tibetano se espalhou pelo país, e no início do século XX quase um terço dos homens adultos eram monges."
+ },
+ "country:MOZ": {
+  "generated_by": "claude (chat)",
+  "summary": "Moçambique é um país do sudeste da África, banhado pelo oceano Índico a leste, com recursos naturais ricos e extensos. Foi anexado pelo Império Português em 1505 e tornou-se independente em 1975. Pouco depois, o país mergulhou em uma longa guerra civil, que durou até 1992. A economia se baseia na agricultura, mas a indústria e o turismo estão crescendo."
+ },
+ "country:MRT": {
+  "generated_by": "claude (chat)",
+  "summary": "A Mauritânia é um país do noroeste da África, e cerca de 90% do território fica no Saara, um deserto. A maior parte da população vive no sul, que tem clima temperado. Berberes ocuparam a região no início do século III, e no fim do século VII tribos árabes chegaram trazendo o islamismo e a língua árabe. A França colonizou o país no início do século XX, e depois da independência, em 1960, ele passou por golpes e períodos de ditadura militar."
+ },
+ "country:MUS": {
+  "generated_by": "claude (chat)",
+  "summary": "Maurício é um país insular do oceano Índico, a cerca de 2 000 km da costa sudeste da África. Inclui as ilhas Maurício e Rodrigues, além de ilhas menores. Foi colônia neerlandesa, depois francesa e, a partir de 1810, britânica, até conquistar a independência em 1968. Hoje faz parte da Comunidade das Nações, da Francofonia (grupo de países de língua francesa) e da União Africana."
+ },
+ "country:MWI": {
+  "generated_by": "claude (chat)",
+  "summary": "O Malawi é um país da África Oriental, e seu nome vem da língua nianja, em que significa \"o sol nascente\". Parte do leste do país é banhada pelo Lago Niassa, chamado no país de Lake Malawi. Desde a independência do Reino Unido, em 1964, o Malawi é uma república presidencial multipartidária e uma democracia representativa. Nessa república, o presidente é chefe de Estado e de governo, e o inglês é a língua oficial."
+ },
+ "country:MYS": {
+  "generated_by": "claude (chat)",
+  "summary": "A Malásia é um país do Sudeste Asiático formado por duas partes: a península Malaia, com ilhas vizinhas, e o norte da ilha de Bornéu. Suas origens estão no reino malaio da região, que a partir do século XVIII ficou sob o Império Britânico. Os territórios se uniram como a Federação Malaia em 1948 e conquistaram a independência em 1957. Em 1963, a federação se uniu ao Norte de Bornéu, a Sarauaque e a Singapura, e recebeu o nome de Malásia. Em 1965, Singapura saiu da federação."
+ },
+ "country:NAM": {
+  "generated_by": "claude (chat)",
+  "summary": "A Namíbia é um país da África Austral com costa no oceano Atlântico. Seu território foi habitado por povos como os coissãs, os damaras e os namas, e a partir do século XIV chegaram os bantos, no que ficou conhecido como Expansão Banta. A região foi colônia alemã até o fim da Primeira Guerra Mundial, depois ficou sob a África do Sul, que impôs ali o apartheid a partir de 1948. O país tornou-se independente em 1990, após a Guerra de Independência da Namíbia."
+ },
+ "country:NER": {
+  "generated_by": "claude (chat)",
+  "summary": "O Níger é um país da África Ocidental sem acesso ao mar, e mais de 75% de sua área está coberta pelo Deserto do Saara. A economia é voltada à subsistência, e a agricultura se concentra no sul, a parte mais fértil do território. A exportação de matérias-primas, principalmente minério de urânio, é um dos principais motores da economia. O país está entre os que têm IDH (Índice de Desenvolvimento Humano, indicador do PNUD) muito baixo, e enfrenta secas, desertificação e extrema pobreza."
+ },
+ "country:NGA": {
+  "generated_by": "claude (chat)",
+  "summary": "A Nigéria é uma república federal da África Ocidental, com costa no Golfo da Guiné, no oceano Atlântico. Tem 36 estados e um território da capital federal. O país tem grande diversidade cultural, com 514 línguas e 371 grupos étnicos reconhecidos. O inglês é a língua oficial e é amplamente usado como língua franca (idioma comum entre povos diferentes). Após a independência, em 1960, o país viveu uma guerra civil com Biafra e décadas de governos militares, e desde 1999 tem um sistema presidencial inspirado no modelo norte-americano."
+ },
+ "country:NIC": {
+  "generated_by": "claude (chat)",
+  "summary": "A Nicarágua é um país da América Central, banhado pelo mar do Caribe a leste e pelo oceano Pacífico a oeste. O Império Espanhol conquistou a região no século XVI, e o país tornou-se independente da Espanha em 1821. Após períodos de instabilidade política e ditadura, tornou-se uma república. A língua principal é o espanhol, mas povos da costa leste falam misquito, sumo e rama, além de um inglês crioulo."
+ },
+ "country:NLD": {
+  "generated_by": "claude (chat)",
+  "summary": "Os Países Baixos, também chamados de Holanda, são uma nação da Europa Ocidental e fazem parte do Reino dos Países Baixos. Trata-se de uma monarquia constitucional parlamentar, banhada pelo mar do Norte. Grande parte do território fica abaixo do nível do mar e foi conquistada com pôlderes (áreas de terra recuperadas da água) e diques. O país é conhecido por moinhos de vento, tulipas, queijo gouda, cerâmica de Delft e bicicletas, além de políticas liberais em relação a drogas, prostituição, eutanásia e aborto."
+ },
+ "country:NOR": {
+  "generated_by": "claude (chat)",
+  "summary": "A Noruega é um país nórdico do norte da Europa, que ocupa a parte ocidental da Península Escandinava. Seu extenso litoral, voltado para o Atlântico Norte e o mar de Barents, é conhecido pelos fiordes (braços de mar entre montanhas altas). O país também tem territórios no Ártico, como o arquipélago de Esvalbarda. Mantém o modelo social escandinavo, com saúde universal, ensino superior subsidiado e um amplo sistema de previdência social."
+ },
+ "country:NPL": {
+  "generated_by": "claude (chat)",
+  "summary": "O Nepal é um país asiático da região dos Himalaias, sem costa marítima. Nele fica o Monte Everest, o ponto mais alto da Terra, na fronteira com a China. O país é pobre, e a agricultura emprega 90% da mão de obra, o que o torna grande fornecedor de arroz para a região. Os terraços usados na irrigação ajudam a conter a erosão do solo há séculos. Lumbini, onde nasceu Sidarta Gautama, o Buda, é reconhecida pela Unesco por seu valor histórico."
+ },
+ "country:NRU": {
+  "generated_by": "claude (chat)",
+  "summary": "Nauru é um pequeno país insular do hemisfério sul, na Oceania, e é o menor país insular do mundo. Seu território é rico em rocha fosfática, da qual se extrai fosfato, substância usada como adubo. A exportação desse fosfato foi a principal atividade econômica do país desde 1907. Nauru foi colônia do Império Alemão e depois foi administrado pela Austrália, Nova Zelândia e Reino Unido, sob a Liga das Nações. Ganhou a independência em 1968."
+ },
+ "country:NZL": {
+  "generated_by": "claude (chat)",
+  "summary": "A Nova Zelândia é um país insular da Oceania, no sudoeste do oceano Pacífico, formado por duas ilhas principais, chamadas Ilha Norte e Ilha Sul, e por muitas ilhas menores. Seu nome em maori, Aotearoa, costuma ser traduzido como \"A Terra da Grande Nuvem Branca\". Por causa do isolamento geográfico, o país desenvolveu uma fauna marcada por aves, algumas extintas após a chegada de seres humanos e de mamíferos trazidos por eles. A maioria da população tem ascendência europeia, sobretudo britânica, e os maoris são minoria."
+ },
+ "country:OMN": {
+  "generated_by": "claude (chat)",
+  "summary": "Omã é um país árabe na costa sudeste da Península Arábica, em uma posição estratégica na foz do Golfo Pérsico. Entre o fim do século XVII e o século XIX foi um poderoso sultanato, que competia com Portugal e a Grã-Bretanha pela influência no Golfo Pérsico e no Oceano Índico. No século XX, o país ficou sob influência do Reino Unido. Hoje é uma monarquia absoluta, com o islamismo como religião oficial. Omã é o único país do mundo cujo nome, em português, começa com a letra O."
+ },
+ "country:PAK": {
+  "generated_by": "claude (chat)",
+  "summary": "O Paquistão é um país soberano do Sul da Ásia, com litoral no Mar da Arábia. Seu território foi lar de culturas antigas, como a Civilização do Vale do Indo, e depois de reinos governados por hindus, muçulmanos, siques e outros povos. Foi governado por impérios como o Persa Aquemênida, o Mongol e o Britânico. O país reúne pessoas de diferentes credos e culturas, e é um dos mais populosos do mundo."
+ },
+ "country:PAN": {
+  "generated_by": "claude (chat)",
+  "summary": "O Panamá é o país mais ao sul da América Central e fica no istmo que liga as Américas do Norte e do Sul. Sua economia é dominada pelos serviços, como as atividades financeiras, a zona de livre-comércio de Colón e o registro de navios mercantes. Em 1903 o Panamá se separou da Colômbia, e o Canal do Panamá foi construído pelos Estados Unidos entre 1904 e 1914. Em 1977 foi assinado um acordo para transferir o canal ao Panamá até o fim do século XX. A receita do canal ainda representa parcela significativa do PIB (soma de bens e serviços produzidos) do país."
+ },
+ "country:PER": {
+  "generated_by": "claude (chat)",
+  "summary": "O Peru é um país sul-americano com litoral no oceano Pacífico. Sua geografia vai de planícies áridas na costa aos picos nevados dos Andes e à floresta amazônica. Ali se desenvolveu a civilização de Caral, uma das mais antigas do mundo, e também o Império Inca, considerado o maior Estado da América pré-colombiana. O território foi elevado a vice-reinado pelo Império Espanhol no século XVI. A independência foi proclamada em 1821, mas governos democráticos foram constantemente interrompidos por golpes de Estado."
+ },
+ "country:PHL": {
+  "generated_by": "claude (chat)",
+  "summary": "As Filipinas são um país do Sudeste Asiático formado por 7 641 ilhas, agrupadas em três grandes divisões: Luzon, Visayas e Mindanau. Vivem ali várias etnias e culturas, e cerca de 12 milhões de filipinos moram no exterior, formando uma das maiores diásporas do mundo. Os negritos estavam entre os primeiros habitantes, seguidos por ondas de povos austronésios. Diversos reinos foram governados por datus, rajás, sultões ou lakans, títulos de chefes locais."
+ },
+ "country:PLW": {
+  "generated_by": "claude (chat)",
+  "summary": "Palau é um pequeno país insular da Micronésia, no Oceano Pacífico, formado por oito ilhas principais e diversos ilhéus e atóis. O país foi povoado há cerca de 3 000 anos por migrantes das Filipinas. Após a derrota da Espanha na Guerra Hispano-Americana, em 1898, as ilhas foram vendidas à Alemanha, e durante a Primeira Guerra Mundial o Japão as conquistou. Depois da Segunda Guerra, passaram para o governo dos Estados Unidos, por meio do Protetorado das Ilhas do Pacífico."
+ },
+ "country:PNG": {
+  "generated_by": "claude (chat)",
+  "summary": "Papua-Nova Guiné é um país da Oceania que ocupa a metade oriental da ilha da Nova Guiné, além de várias ilhas e arquipélagos. Tem uma das maiores diversidades culturais do mundo, com 848 línguas listadas, 12 delas sem falantes vivos. A maior parte da população vive em comunidades tradicionais, e 82% vivem em áreas rurais. A partir de 2011, o forte crescimento da mineração fez do país uma das economias de crescimento mais rápido do mundo."
+ },
+ "country:POL": {
+  "generated_by": "claude (chat)",
+  "summary": "A Polônia é um país da Europa Central e um Estado unitário dividido em 16 voivodias (subdivisões administrativas). Muitos historiadores situam o início do Estado polonês em 966, quando Mieszko I se converteu ao catolicismo. Em 1569, a União de Lublin criou a Comunidade Polonesa-Lituana, que deixou de existir entre 1772 e 1795, quando o território foi dividido entre a Prússia, o Império Russo e a Áustria. A Polônia recuperou a independência no fim da Primeira Guerra Mundial, em 1918."
+ },
+ "country:PRK": {
+  "generated_by": "claude (chat)",
+  "summary": "A Coreia do Norte é um país do leste da Ásia que ocupa a parte norte da península coreana. Ao sul, é separada da Coreia do Sul pela Zona Desmilitarizada Coreana. Depois da Segunda Guerra, o norte foi ocupado pela União Soviética e o sul pelos Estados Unidos, e em 1948 surgiram dois governos independentes. A Guerra da Coreia (1950–1953) terminou com um armistício, mas nenhum tratado de paz foi assinado. O país se descreve como um Estado socialista autossuficiente."
+ },
+ "country:PRT": {
+  "generated_by": "claude (chat)",
+  "summary": "Portugal é um país soberano localizado no sudoeste da Europa, na parte ocidental da Península Ibérica, com arquipélagos no Atlântico Norte: os Açores e a Madeira. É a nação mais a oeste do continente europeu. O nome do país vem da cidade do Porto, cujo nome latino-celta era Portus Cale. O território foi habitado desde a pré-história e conquistado por romanos, germânicos e mouros. Em 1139 foi estabelecido o Reino de Portugal, cuja independência foi reconhecida em 1179."
+ },
+ "country:PRY": {
+  "generated_by": "claude (chat)",
+  "summary": "O Paraguai é um país sem costa marítima no centro da América do Sul. Ao lado da Bolívia, é um dos dois países do continente que não têm saída para o mar. O rio Paraguai divide o país entre leste e oeste e é a rota de transporte mais importante. A região leste é muito plana, e a soja é o principal produto de exportação; no oeste, a pecuária é a principal atividade. Muitos brasiguaios, brasileiros que vivem no país, moram perto da fronteira com o Brasil."
+ },
+ "country:QAT": {
+  "generated_by": "claude (chat)",
+  "summary": "O Catar é um emirado absolutista e hereditário, que ocupa uma pequena península na costa nordeste da Península Arábica, cercada pelo golfo Pérsico. Antes da descoberta do petróleo, sua economia baseava-se na extração de pérolas e no comércio marítimo. Depois da descoberta do petróleo e do gás natural, tornou-se um dos países mais ricos do mundo. Foi protetorado britânico até 1971 e sediou a Copa do Mundo FIFA de 2022."
+ },
+ "country:ROU": {
+  "generated_by": "claude (chat)",
+  "summary": "A Romênia é uma república localizada no leste e sudeste da Europa, na costa ocidental do mar Negro. Cerca de 90% da população se identifica como praticante da Ortodoxia Oriental, e a língua nativa é o romeno, uma língua românica. O país surgiu no interior da antiga Dácia, uma província do Império Romano. Conquistou a independência do Império Otomano em 1877 e, depois da Primeira Guerra Mundial, uniu Transilvânia, Bucovina e Bessarábia ao reino."
+ },
+ "country:RUS": {
+  "generated_by": "claude (chat)",
+  "summary": "A Rússia é o maior país do planeta, cobrindo mais de um nono da superfície terrestre, e fica no norte da Eurásia. Sua história começa com os povos eslavos do leste. O primeiro Estado eslavo, a Rússia de Kiev, adotou o cristianismo ortodoxo do Império Bizantino em 988, o que ajudou a definir a cultura russa. Depois de se fragmentar, a região foi reunificada pela Moscóvia, que lutou contra a Horda de Ouro mongol."
+ },
+ "country:RWA": {
+  "generated_by": "claude (chat)",
+  "summary": "Ruanda é um país sem litoral da África centro-oriental, localizado na região dos Grandes Lagos. Em 1994 ocorreu um genocídio, o assassinato sistemático de um grupo de pessoas, no qual cerca de 800 mil pessoas foram mortas. Desde então o país viveu uma grande recuperação social, e hoje é considerado um modelo de desenvolvimento. Em 2008, Ruanda se tornou o primeiro país a eleger uma legislatura nacional em que a maioria dos membros era de mulheres. A população é predominantemente jovem e rural."
+ },
+ "country:SAU": {
+  "generated_by": "claude (chat)",
+  "summary": "A Arábia Saudita é o maior país árabe da Ásia e ocupa a maior parte da península Arábica. Tem litoral no mar Vermelho e no golfo Pérsico. Suas cidades sagradas do islamismo são Meca e Medina. O reino foi fundado por Abd al-Aziz Al Saud, conhecido como Ibn Saud, em 1932. Desde então é uma monarquia absoluta teocrática, cujo governo se descreve como islâmico e é muito influenciado pelo uaabismo."
+ },
+ "country:SDN": {
+  "generated_by": "claude (chat)",
+  "summary": "O Sudão é um país do nordeste da África, com litoral no Mar Vermelho. Ali se desenvolveram culturas antigas, como o Reino de Kerma e o Reino de Cuxe, e a região foi palco da guerra de Jebel Sahaba, considerada a mais antiga guerra conhecida no mundo. Após a queda de Cuxe, os núbios formaram três reinos cristãos. Entre os séculos XIV e XV, nômades árabes colonizaram a maior parte do país, e no século XIX o Egito conquistou todo o território."
+ },
+ "country:SEN": {
+  "generated_by": "claude (chat)",
+  "summary": "O Senegal é um país da África Ocidental, com litoral no oceano Atlântico, e deve seu nome ao rio que faz fronteira com ele. A Gâmbia forma um quase-enclave (território cercado por outro país) dentro do território, penetrando mais de 300 km para o interior. O clima é tropical e seco, com uma estação seca e outra chuvosa. A França assumiu o controle da costa, ergueu comunas como Dacar e, em 1886, transformou o Reino de Caior em protetorado."
+ },
+ "country:SGP": {
+  "generated_by": "claude (chat)",
+  "summary": "Singapura é uma cidade-Estado insular no Sudeste Asiático, formada por 63 ilhas e localizada na ponta sul da Península Malaia. Quase metade do território é coberta por vegetação, e novas terras estão sendo criadas por aterro marítimo. Foi fundada como posto comercial da Companhia Britânica das Índias Orientais, em 1819. Uniu-se à Malásia em 1963 e tornou-se um Estado independente dois anos depois. Hoje é um dos quatro Tigres Asiáticos, grupo de economias que cresceram muito."
+ },
+ "country:SLB": {
+  "generated_by": "claude (chat)",
+  "summary": "As Ilhas Salomão são um país do oceano Pacífico, na Melanésia, formado por ilhas do arquipélago de mesmo nome e por outras ilhas e atóis isolados. As ilhas foram habitadas por milhares de anos. Em 1568, o navegador espanhol Álvaro de Mendaña foi o primeiro europeu a chegar. Durante a Segunda Guerra Mundial, a região foi palco de ferozes combates entre os Estados Unidos e o Império do Japão. Hoje é uma monarquia constitucional, com o monarca britânico como chefe de Estado."
+ },
+ "country:SLE": {
+  "generated_by": "claude (chat)",
+  "summary": "A Serra Leoa é um país da África Ocidental, com clima tropical e ambientes que vão de savanas a florestas tropicais. Em 1462, o explorador português Pedro de Sintra visitou a área e a nomeou Serra Leoa. O país foi um importante centro do comércio transatlântico de escravos, até que Freetown foi fundada em 1792 como lar para ex-escravos do Império Britânico. Abriga a Fourah Bay College, fundada em 1827, a universidade mais antiga da África Ocidental."
+ },
+ "country:SLV": {
+  "generated_by": "claude (chat)",
+  "summary": "El Salvador é um país da América Central, limitado pelo oceano Pacífico, pela Guatemala e por Honduras. Ali houve um importante núcleo indígena, o Senhorio de Cuzcatlán, que significa \"Lugar de joias ou colares\" em náuatle. A economia foi historicamente dominada pela agricultura, começando pelo índigo no período colonial, e depois pelo café, que no início do século XX representava 90% das receitas de exportação. Ficou independente da Espanha em 1821."
+ },
+ "country:SMR": {
+  "generated_by": "claude (chat)",
+  "summary": "San Marino é um pequeno país situado nos Apeninos, completamente cercado pela Itália. É considerado o Estado nacional mais antigo do mundo, e foi fundado em 301 pelo diácono Marinho. A Constituição é histórica, ou seja, não escrita, e é formada por documentos como os Estatutos de 1600. O país tem governo parlamentar, com um Grande e Geral Conselho de sessenta membros."
+ },
+ "country:SOM": {
+  "generated_by": "claude (chat)",
+  "summary": "A Somália é um país do Chifre da África, na parte nordeste do continente, banhado pelo oceano Índico e pelo golfo de Adem. Na Antiguidade foi um importante centro de comércio, fornecendo incenso, mirra e especiarias para povos como egípcios, fenícios e babilônios. Segundo a maioria dos estudiosos, ali ficava o antigo Reino de Punt, que tinha relações estreitas com o Egito faraônico. Com o nascimento do islamismo do outro lado do mar Vermelho, os comerciantes somalis foram gradualmente influenciados pela nova religião."
+ },
+ "country:SRB": {
+  "generated_by": "claude (chat)",
+  "summary": "A Sérvia é um país do sudeste da Europa, na região balcânica. Até 2006 integrou uma confederação com Montenegro, chamada Sérvia e Montenegro, e é reconhecida como Estado sucessor da antiga Iugoslávia. Em 2008, a maioria albanesa do Kosovo declarou independência de forma unilateral, mas a Sérvia não reconhece essa independência. Em 2009, o país apresentou sua candidatura oficial de adesão à União Europeia."
+ },
+ "country:SSD": {
+  "generated_by": "claude (chat)",
+  "summary": "O Sudão do Sul é um país sem litoral da África Oriental, onde o Nilo Branco atravessa as planícies e alimenta o Sude, uma vasta região de pântanos. Foi parte do Sudão Anglo-Egípcio até 1956, e em 2011 um referendo aprovou a separação, com cerca de 98,8% dos votos. A guerra civil de 2013 a 2018 matou centenas de milhares de pessoas e deslocou milhões. O país é o soberano de reconhecimento amplo mais recentemente criado."
+ },
+ "country:STP": {
+  "generated_by": "claude (chat)",
+  "summary": "São Tomé e Príncipe é um país insular do Golfo da Guiné, na costa oeste da África Central, formado por duas ilhas principais. Essas ilhas estavam desabitadas até serem descobertas por exploradores portugueses em 1470. Colonizadas no século XVI, serviram de entreposto para o comércio de escravos, e o solo vulcânico favoreceu o cultivo de açúcar, café e cacau, atividades que dependiam do trabalho escravo. A cultura, os costumes e a música mesclam influências europeias e africanas, e a maioria da população é católica."
+ },
+ "country:SUR": {
+  "generated_by": "claude (chat)",
+  "summary": "Suriname é um país do norte da América do Sul, habitado por muitos povos indígenas antes de ser disputado pelas potências europeias no século XVI. No fim do século XVII, ficou sob domínio holandês e teve economia de plantação, baseada em escravos africanos. Depois da abolição da escravidão, vieram servos contratados da Ásia. Em 1975, deixou o Reino dos Países Baixos e se tornou independente, mantendo laços econômicos, diplomáticos e culturais com a antiga metrópole."
+ },
+ "country:SVK": {
+  "generated_by": "claude (chat)",
+  "summary": "Eslováquia é um país da Europa Central, em grande parte montanhoso, e sua população é composta principalmente de eslovacos. A língua oficial, o eslovaco, pertence à família das línguas eslavas, e os eslavos chegaram à região nos séculos V e VI. Após séculos sob o Reino da Hungria e o Império Austro-Húngaro, o país ficou unido aos checos na Checoslováquia. Depois da Segunda Guerra, passou a ter um regime socialista ligado à União Soviética. Tornou-se independente em 1993, após a separação pacífica da Checoslováquia, e hoje tem uma economia avançada, que entrou na União Europeia em 2004."
+ },
+ "country:SVN": {
+  "generated_by": "claude (chat)",
+  "summary": "Eslovênia é um pequeno país da Europa Central, situado onde se encontram quatro grandes regiões: os Alpes, a dinárica, a panônica e a mediterrânica. Ao longo da história, fez parte de impérios como o Romano, o Bizantino e a Monarquia de Habsburgo, até conquistar a independência em 1991. Ex-país comunista, hoje pertence à União Europeia, ao espaço Schengen e à Zona do Euro. Nos últimos anos, melhorou seus indicadores socioeconômicos, o que se reflete no Índice de Desenvolvimento Humano, um indicador de qualidade de vida."
+ },
+ "country:SWE": {
+  "generated_by": "claude (chat)",
+  "summary": "Suécia é um país nórdico, no lado oriental da península Escandinava, banhado pelo mar Báltico. Seu terreno é plano ou ondulado no sul, enquanto o norte tem uma planície costeira seguida de um interior acidentado, com altas montanhas junto à fronteira com a Noruega. A maior parte das pessoas vive em áreas urbanas, e a metade sul do país é a mais povoada. Trata-se de uma monarquia constitucional hereditária com sistema parlamentar: o monarca tem funções apenas representativas, e quem chefia o governo é o primeiro-ministro."
+ },
+ "country:SWZ": {
+  "generated_by": "claude (chat)",
+  "summary": "Essuatíni é um país da África Austral que recebeu o nome do rei Mswati II, cujo reinado no século XIX expandiu e unificou o território. Por muito tempo, foi conhecido como Suazilândia. Trata-se de um país em desenvolvimento, com economia pequena baseada na agropecuária, e não produz alimentos suficientes para si mesmo. Ele exporta cana-de-açúcar e tem importantes reservas de carvão mineral. Como o setor agrícola e o manufatureiro empregam a maior parte das pessoas, a moeda, o lilanguéni, é atrelada ao rand sul-africano."
+ },
+ "country:SYC": {
+  "generated_by": "claude (chat)",
+  "summary": "Seicheles é um país insular do oceano Índico ocidental, formado por 115 ilhas agrupadas em vários arquipélagos. Era desabitado até ser encontrado pelos europeus no século XVI, e depois disputou o território entre interesses franceses e britânicos, até ficar sob controle britânico no fim do século XIX. Após a independência do Reino Unido, em 1976, deixou de ser basicamente agrícola e passou a ter uma economia diversificada de mercado, com forte crescimento de serviços, setor público e turismo. Desde o fim de 2010, o governo estimula o investimento estrangeiro, e o país tem o maior PIB per capita entre as nações africanas, ou seja, a maior riqueza média por pessoa."
+ },
+ "country:SYR": {
+  "generated_by": "claude (chat)",
+  "summary": "Síria é um país da Ásia Ocidental, com planícies férteis, altas montanhas e desertos, e abriga diversos grupos étnicos e religiosos, como árabes, curdos, armênios, assírios e turcos. Os árabes sunitas formam o maior grupo da população. Antigamente, o nome Síria era sinônimo de Levante, região do Oriente Médio às margens do Mediterrâneo, e o território abrigou antigos reinos e impérios. Na era islâmica, uma de suas cidades mais antigas foi sede de um califado. A Síria moderna surgiu após a Primeira Guerra Mundial, durante o Mandato Francês, período em que a França administrava a região."
+ },
+ "country:TCD": {
+  "generated_by": "claude (chat)",
+  "summary": "Chade é um país sem acesso ao mar, no centro-norte da África, dividido em três grandes regiões: deserto no norte, faixa árida do Sael no centro e savana fértil no sul. O Lago Chade, que deu nome ao país, é o maior corpo de água do território. O país abriga mais de duzentas etnias, e as línguas oficiais são o árabe e o francês. Depois de séculos de impérios que controlavam as rotas do comércio transaariano, a França conquistou e colonizou a região no século XIX. Em 1960, a independência foi proclamada, mas revoltas contra a política do país levaram muçulmanos do norte a uma guerra civil."
+ },
+ "country:TGO": {
+  "generated_by": "claude (chat)",
+  "summary": "Togo é um pequeno país africano, tropical e estreito, com litoral no oceano Atlântico, que reúne povos de origens diferentes. O grupo euê é o mais numeroso e vive sobretudo no sul, perto do litoral, região mais desenvolvida. A maioria dos habitantes trabalha na agricultura, com destaque para algodão e cana-de-açúcar. O porto da capital faz do país um importante centro de comércio regional, e, mesmo assim, ele está entre os mais pobres do mundo. No passado, a costa foi um grande centro de comércio de escravos para os europeus, e em 1884 a Alemanha declarou a região um protetorado, isto é, um território sob sua proteção, chamado Togolândia."
+ },
+ "country:THA": {
+  "generated_by": "claude (chat)",
+  "summary": "Tailândia, antes conhecida como Sião, é um país do Sudeste Asiático, no centro da península da Indochina, com o mar como parte de suas fronteiras. Os historiadores costumam considerar o Reino de Sucotai o início de sua história. O Reino de Aiutaia foi o primeiro a ter contato com o Ocidente, por meio de uma missão diplomática portuguesa. A dinastia Chacri foi fundada por Rama I, e em 1932 o país passou de monarquia absoluta para constitucional. Em 1939, adotou o nome atual, Tailândia. Em 2014, uma junta militar, grupo de militares no comando, tomou o poder em um golpe de Estado."
+ },
+ "country:TJK": {
+  "generated_by": "claude (chat)",
+  "summary": "Tajiquistão é um país montanhoso encravado na Ásia Central, ou seja, cercado por terra e sem acesso ao mar. Cerca de 90% do seu território é coberto por montanhas. A maioria da população é de etnia tajique, que compartilha cultura e história com o Afeganistão e fala persa, oficialmente chamado idioma tajique. O país já fez parte do Império Samânida e, no século XX, tornou-se uma república da União Soviética. Após a independência, enfrentou uma devastadora guerra civil, de 1992 a 1997. Desde então, a estabilidade política e a ajuda externa permitiram o crescimento da economia, impulsionado sobretudo pelo comércio de algodão e de fio de alumínio."
+ },
+ "country:TKM": {
+  "generated_by": "claude (chat)",
+  "summary": "Turquemenistão é um país da Ásia Central, situado em territórios que foram caminhos de civilizações por séculos. Na Idade Média, Merv, hoje Mary, era uma das grandes cidades do mundo islâmico e uma parada importante na Rota da Seda, grande caminho de comércio com a China. Anexado ao Império Russo em 1881, tornou-se república da União Soviética em 1924 e independente em 1991. Sua economia cresceu muito em 2012, mas depende de uma única mercadoria de exportação. O país tem a quarta maior reserva de gás natural do mundo, e a maior parte de seu território é coberta pelo Deserto de Caracum."
+ },
+ "country:TLS": {
+  "generated_by": "claude (chat)",
+  "summary": "Timor-Leste é um dos países mais jovens do mundo e ocupa a parte oriental da ilha de Timor, no Sudeste Asiático. Durante a ocupação indonésia, a língua mais falada era o indonésio, mas hoje o tétum é o mais usado, sobretudo na capital. O tétum e o português são as duas línguas oficiais, enquanto o indonésio e o inglês são consideradas línguas de trabalho. Geograficamente, o país fica no Sudeste Asiático, mas, do ponto de vista biológico, se aproxima das ilhas da Melanésia, o que faria dele uma nação transcontinental."
+ },
+ "country:TON": {
+  "generated_by": "claude (chat)",
+  "summary": "Tonga é um país da Oceania, integrante da Polinésia, formado por 177 ilhas, também conhecidas como Ilhas Amigáveis. O nome, em muitas línguas polinésias, significa sul. Os neerlandeses Willem Schouten e Jacob Le Maire exploraram o arquipélago em 1616. Em 1900, o território virou protetorado britânico, isto é, ficou sob proteção do Reino Unido. Em 1970, o país conquistou a independência e passou a integrar a ONU e outras organizações do Pacífico. Hoje é uma monarquia constitucional, chefiada pelo rei Tupou VI."
+ },
+ "country:TTO": {
+  "generated_by": "claude (chat)",
+  "summary": "Trindade e Tobago é um país insular do Caribe, situado nas Pequenas Antilhas. O país é formado pelas ilhas de Trindade e Tobago, além de vários ilhéus, e tem clima tropical e terreno montanhoso. A região fica fora da chamada cintura de furacões, área propensa a esses fenômenos no Caribe. A ilha de Trindade é a maior e a mais povoada. O país tem a segunda maior comunidade de língua inglesa da região, atrás apenas da Jamaica. A ilha de Trindade foi colônia espanhola desde a chegada de Cristóvão Colombo, em 1498, até 1797."
+ },
+ "country:TUN": {
+  "generated_by": "claude (chat)",
+  "summary": "Tunísia é um país da África do Norte, na região do Magrebe, com costa no mar Mediterrâneo. Quase 40% do território é ocupado pelo deserto do Saara, e o restante tem terras férteis que foram berço da civilização cartaginesa. Essa civilização chegou ao auge antes de ser dominada pelo Império Romano. Depois, o território fez parte do Império Otomano e, em 1881, tornou-se protetorado francês, isto é, ficou sob controle da França, até conquistar a independência em 1956. Em 1957, foi proclamada uma república, e hoje o país integra a Liga Árabe e a União Africana."
+ },
+ "country:TUR": {
+  "generated_by": "claude (chat)",
+  "summary": "Turquia é um país transcontinental: a maior parte do território fica na Ásia Ocidental e uma parte menor, na Europa Oriental. O país se estende pela península da Anatólia e pela Trácia Oriental, na região dos Bálcãs. Os Estreitos Turcos, formados pelo mar de Mármara, pelo Bósforo e pelos Dardanelos, separam a Europa da Ásia. Os turcos começaram a migrar para a região no século XI, processo acelerado pela vitória do Império Seljúcida sobre o Império Bizantino, na Batalha de Manzicerta, em 1071."
+ },
+ "country:TUV": {
+  "generated_by": "claude (chat)",
+  "summary": "Tuvalu é um Estado da Polinésia formado por um grupo de nove ilhas e atóis, antigamente chamado Ilhas Ellice. Fica no sul da Oceania, e seu atol principal, Funafuti, é formado por mais de 30 ilhas. A maior parte da população é tuvaluana, e o restante é de outros grupos polinésios, principalmente vindos de Kiribati. O nome Tuvalu significa grupo de oito, na língua tuvaluana, e simboliza as oito ilhas que originalmente eram habitadas. A distância até as ilhas vizinhas é considerável."
+ },
+ "country:TZA": {
+  "generated_by": "claude (chat)",
+  "summary": "Tanzânia é um país da África Oriental, com costa no oceano Índico, que inclui o arquipélago de Zanzibar. Trata-se de um estado unitário dividido em 26 regiões. Seu nome combina Tanganica e Zanzibar, dois estados unidos em 1964. O território é montanhoso e densamente florestado no nordeste, onde fica o Monte Kilimanjaro. Ao norte e ao oeste, estão alguns dos Grandes Lagos da África, como o Lago Vitória, o maior do continente, e o Lago Tanganica, o mais profundo, conhecido por suas espécies únicas de peixes. Dar es Salaam, a maior cidade, segue como principal centro das instituições do governo."
+ },
+ "country:UGA": {
+  "generated_by": "claude (chat)",
+  "summary": "Uganda é um país sem saída para o mar, no leste da África, situado na região dos Grandes Lagos e dentro da bacia do rio Nilo. Parte do Lago Vitória fica no sul do país, e o clima é variado, mas geralmente de savana. O nome vem do reino do Buganda, ainda considerado uma entidade semiautônoma, que ocupa a região central e tem os túmulos de seus reis em Kasubi, patrimônio mundial. Os primeiros habitantes eram caçadores-coletores, e depois populações de língua bantu migraram para o sul. Depois, o território foi governado como colônia britânica, até a independência, em 1962."
+ },
+ "country:UKR": {
+  "generated_by": "claude (chat)",
+  "summary": "Ucrânia é um país do Leste Europeu, com litoral nos mares de Azov e Negro. O território é habitado desde a Pré-história e, na Idade Média, foi um centro chave da cultura eslava oriental, com a Rússia de Kiev como base da identidade ucraniana. Após a invasão mongol e a fragmentação em principados, a região foi dividida e governada por vários poderes, como a Comunidade Polaco-Lituana e o Império Otomano. Um Estado cossaco prosperou nos séculos XVII e XVIII. Depois da Revolução Russa, surgiu um movimento nacional pela autodeterminação, isto é, pelo direito do povo de decidir seu próprio destino, e em 1922 a República Socialista Soviética ucraniana tornou-se membro fundador da União Soviética."
+ },
+ "country:URY": {
+  "generated_by": "claude (chat)",
+  "summary": "Uruguai é um país do sudeste da América do Sul, em que a maioria da população tem ascendência principalmente europeia. Ele é o segundo menor país da América do Sul, e o rio Uruguai e o estuário do rio da Prata marcam parte de suas fronteiras. Foi colonizado por portugueses e espanhóis, e conquistou a independência do Império do Brasil entre 1810 e 1828, após guerras que envolveram Espanha, Portugal, Argentina e o próprio Brasil. Atualmente, é uma democracia constitucional, na qual o presidente é ao mesmo tempo chefe de Estado e chefe de governo."
+ },
+ "country:USA": {
+  "generated_by": "claude (chat)",
+  "summary": "Estados Unidos são uma república constitucional federal, formada por 50 estados e um distrito federal, ou seja, uma união de estados com governo central. Sua geografia é muito diversa, com desertos, planícies, florestas e montanhas que abrigam grande variedade de espécies. O país é uma das nações mais multiculturais e étnicas do mundo, produto de forte imigração de muitos países. Os paleoindígenas, que migraram da Ásia há cerca de quinze mil anos, habitam o território até hoje, embora sua população tenha sido muito reduzida após o contato com os europeus, por causa de doenças e guerras."
+ },
+ "country:UZB": {
+  "generated_by": "claude (chat)",
+  "summary": "Uzbequistão é um país da Ásia Central, duplamente encravado, ou seja, sem acesso ao mar e cercado por terra. A língua oficial é o uzbeque, e a religião principal é o islamismo, professado pela maioria dos uzbeques. A região fez parte do Canato Túrquico e depois do Império Timúrida, e foi conquistada no início do século XVI por nômades turcomanos. Anexado pelo Império Russo no fim do século XIX, tornou-se em 1924 uma república da União Soviética. Declarou independência em 31 de agosto de 1991 e hoje é uma república democrática e laica, ou seja, sem religião oficial, com herança cultural diversa."
+ },
+ "country:VAT": {
+  "generated_by": "claude (chat)",
+  "summary": "Vaticano, ou Cidade do Vaticano, é uma cidade-Estado soberana, murada, situada dentro da cidade de Roma, na Itália, da qual historicamente fazia parte. Existe como Estado desde 1929. É a sede da Igreja Católica e a residência do Papa, que a governa como bispo de Roma. Trata-se de um Estado eclesiástico, ou seja, governado por autoridades religiosas. A Santa Sé é diferente: ela é o órgão central da Igreja Católica, e seus documentos oficiais são emitidos principalmente em latim."
+ },
+ "country:VCT": {
+  "generated_by": "claude (chat)",
+  "summary": "São Vicente e Granadinas é um país do Caribe, nas Pequenas Antilhas, formado pela ilha de São Vicente e pelos dois terços norte de uma cadeia de ilhas menores, as Granadinas. De influência colonial britânica, hoje faz parte da Commonwealth, comunidade de países ligados ao Reino Unido, e da CARICOM, bloco de cooperação do Caribe. A maior parte do país fica dentro do Cinturão de Furacões, região propensa à ocorrência desses fenômenos. Sua principal ilha, São Vicente, tem 18 km de comprimento e 11 km de largura."
+ },
+ "country:VEN": {
+  "generated_by": "claude (chat)",
+  "summary": "Venezuela é um país do norte da América do Sul, com uma parte continental e inúmeras pequenas ilhas no mar do Caribe. O território foi colonizado pelo Império Espanhol em 1522, apesar da resistência dos povos nativos. O país é amplamente conhecido por suas vastas reservas de petróleo, pela diversidade ambiental e por seus recursos naturais. É considerado megadiverso, ou seja, tem fauna variada e grande variedade de habitats protegidos. Mantém disputas territoriais com a Guiana, que envolvem parte de seu território."
+ },
+ "country:VNM": {
+  "generated_by": "claude (chat)",
+  "summary": "Vietnã é um estado socialista localizado no leste da península da Indochina, no Sudeste Asiático. A parte norte do país fez parte da China imperial por mais de mil anos, até 938. Naquele ano, os vietnamitas se tornaram independentes após a vitória na batalha de Bạch Đằng. Depois, a península foi colonizada pelos franceses, e os vietnamitas lutaram contra esse domínio na Primeira Guerra da Indochina, que resultou na expulsão dos franceses em 1954. Hoje, é um dos estados marxistas-leninistas existentes, regime inspirado nas ideias de Marx e Lênin."
+ },
+ "country:VUT": {
+  "generated_by": "claude (chat)",
+  "summary": "Vanuatu é um Estado soberano insular da Melanésia, na Oceania, que ocupa o arquipélago das Novas Hébridas. Seu nome oficial aparece em bislamá, a língua local, além de inglês e francês, o que mostra a mistura de influências no país. Ele tem fronteiras marítimas com outros territórios da região, como as ilhas Salomão e a Nova Caledônia, território francês."
+ },
+ "country:WSM": {
+  "generated_by": "claude (chat)",
+  "summary": "Samoa é um Estado soberano da Polinésia, na Oceania, formado pelas duas maiores ilhas do arquipélago Samoa, Savai'i e Upolu. Antes conhecido como Samoa Ocidental, o país conquistou a independência da Nova Zelândia em 1962 e faz parte da Comunidade Britânica, associação de antigas colônias do Reino Unido. Antes do século XX, exploradores europeus chamaram todo o arquipélago de Ilhas Navegadores, por causa das habilidades marítimas dos samoanos."
+ },
+ "country:YEM": {
+  "generated_by": "claude (chat)",
+  "summary": "Iêmen é um país árabe que ocupa o extremo sudoeste da Península Arábica, com litoral no mar Vermelho e no mar da Arábia, além de algumas ilhas, como Socotorá. O país abrigou o Reino de Sabá, que floresceu por mais de mil anos. Depois, a região teve influência do judaísmo e do cristianismo, e o islamismo se espalhou rapidamente no século VII, com tropas iemenitas cruciais para as conquistas islâmicas iniciais. A administração do país sempre foi notoriamente difícil. No início do século XX, o território se dividiu entre os impérios Otomano e Britânico."
+ },
+ "country:ZAF": {
+  "generated_by": "claude (chat)",
+  "summary": "África do Sul é um país no extremo sul da África, entre os oceanos Atlântico e Índico, conhecido por sua biodiversidade e pela grande variedade de culturas, idiomas e crenças religiosas. Entre suas várias línguas oficiais, o africâner, de origem neerlandesa, é falado principalmente por brancos e mestiços, enquanto o inglês é a língua mais usada na vida pública e comercial. Multiétnico, o país tem as maiores comunidades de europeus, indianos e mestiços da África. Considerada uma economia de renda média alta pelo Banco Mundial, está entre as maiores do continente."
+ },
+ "country:ZMB": {
+  "generated_by": "claude (chat)",
+  "summary": "Zâmbia é um país sem costa marítima, localizado na África Austral. Sua população se concentra sobretudo no sul e na província de Copperbelt, no norte, principais centros econômicos do país. A região foi habitada originalmente por povos coissãs e, depois, afetada pela expansão bantu no século XIII. Após expedições europeias no século XVIII, a Grã-Bretanha colonizou a área. Em 24 de outubro de 1964, a Zâmbia tornou-se independente como república dentro da Commonwealth, e Kenneth Kaunda se tornou seu primeiro presidente."
+ },
+ "country:ZWE": {
+  "generated_by": "claude (chat)",
+  "summary": "Zimbábue é um país sem saída para o mar, encravado no sul da África, entre os rios Zambeze e Limpopo. Tem 16 idiomas oficiais, sendo o inglês, o xona e o ndebele setentrional os mais usados. Desde o século XI, a região foi local de vários estados e reinos organizados, além de rota de migração e comércio. Na década de 1890, a Companhia Britânica da África do Sul de Cecil Rhodes demarcou o território, que se tornou colônia britânica em 1923. Após uma guerra de guerrilha, isto é, de combates travados por pequenos grupos armados, a independência foi alcançada em 1980, e Robert Mugabe se tornou primeiro-ministro."
+ },
+ "element:Ac": {
+  "generated_by": "claude (chat)",
+  "summary": "O actínio é um elemento químico sólido à temperatura ambiente. Ele dá nome aos actinídeos, um conjunto de metais de transição interna, termo usado para elementos de posição especial na tabela periódica. Suas principais aplicações são na radioterapia, tratamento que usa radiação, e como fonte de nêutrons, partículas que existem dentro do núcleo dos átomos. Foi descoberto em 1899 pelo francês André-Louis Debierne."
+ },
+ "element:Ag": {
+  "generated_by": "claude (chat)",
+  "summary": "A prata, também chamada argento, é um elemento químico de símbolo Ag. À temperatura ambiente ela está no estado sólido. Seu nome vem de uma palavra indo-europeia que significa brilhante, e estima-se que ela tenha sido descoberta logo depois do cobre e do ouro."
+ },
+ "element:Al": {
+  "generated_by": "claude (chat)",
+  "summary": "O alumínio é um metal macio, não magnético e com aparência semelhante à da prata, pois reflete muito bem a luz. Ele é bem mais leve que o aço, com densidade de cerca de um terço da dele. Como tem grande afinidade pelo oxigênio, forma uma camada protetora de óxido na superfície quando exposto ao ar. Por reagir tanto, não aparece sozinho na natureza, mas combinado em cerca de 270 minerais diferentes, principalmente nas rochas da crosta terrestre."
+ },
+ "element:Am": {
+  "generated_by": "claude (chat)",
+  "summary": "O amerício é um metal radioativo, relativamente maleável e de aparência prateada. Ele é muito usado em câmaras de ionização de detectores de fumaça comerciais, dispositivos que detectam partículas no ar, além de fontes de nêutrons e medidores industriais. A maior parte dele é produzida bombardeando urânio ou plutônio com nêutrons em reatores nucleares. Seu nome homenageia o Continente Americano, e ele foi produzido pela primeira vez em 1944 por um grupo liderado por Glenn T. Seaborg."
+ },
+ "element:Ar": {
+  "generated_by": "claude (chat)",
+  "summary": "O argônio é um gás incolor, inodoro e insípido em temperatura ambiente. Ele se forma pela decomposição radioativa do potássio-40, um processo natural em que o gás migra lentamente das rochas para a atmosfera. Cerca de 1,29% do peso da atmosfera terrestre é argônio. Ele é usado em iluminação, solda, semicondutores e na extinção de incêndios."
+ },
+ "element:As": {
+  "generated_by": "claude (chat)",
+  "summary": "O arsênio é um elemento que aparece em minerais que contêm enxofre e metais. Sua forma cinzenta, de aspecto metálico, concentra os usos industriais, como em baterias e componentes eletrônicos. Alguns de seus compostos já foram usados em inseticidas, mas esses usos foram restringidos por efeitos na saúde e no ambiente. A toxicidade depende da forma química: o arsênio inorgânico pode causar intoxicação e câncer, mas a arsenobetaína de alimentos marinhos é bem menos tóxica."
+ },
+ "element:At": {
+  "generated_by": "claude (chat)",
+  "summary": "O astato, também chamado astatínio, é um elemento químico de símbolo At. À temperatura ambiente ele se encontra no estado sólido. Atualmente há cerca de 31 gramas dele no planeta Terra, sendo o elemento mais raro conhecido."
+ },
+ "element:Au": {
+  "generated_by": "claude (chat)",
+  "summary": "O ouro é um elemento químico de símbolo Au, derivado do latim aurum, e é um metal brilhante, levemente amarelo-alaranjado e denso. Na forma pura é macio, maleável e dúctil, e está entre os elementos menos reativos. É muito usado em joalheria, na indústria e na eletrônica, além de ser considerado uma reserva de valor. Na natureza costuma aparecer em estado livre, como pepitas ou grãos em rochas e depósitos aluviais."
+ },
+ "element:B": {
+  "generated_by": "claude (chat)",
+  "summary": "Boro é um semimetal que pode formar cristais escuros, duros e quebradiços, ou um pó castanho sem organização cristalina. Na natureza, ele aparece sobretudo em minerais de borato, concentrados em depósitos formados pela evaporação de águas. Sua maior parte é usada em compostos, principalmente em vidros, fibras de vidro e cerâmicas, mas também entra na fabricação de detergentes, materiais resistentes ao calor e semicondutores, componentes usados em aparelhos eletrônicos. O isótopo boro-10 absorve nêutrons e tem aplicações na tecnologia nuclear. As plantas precisam de pequenas quantidades de boro para crescer, mas o excesso pode prejudicá-las."
+ },
+ "element:Ba": {
+  "generated_by": "claude (chat)",
+  "summary": "O bário é um elemento químico de símbolo Ba, cujo nome vem do grego barýs, que significa pesado. É um metal macio, de aspecto prateado, tóxico e pertencente à família dos metais alcalino-terrosos. Por ser muito reativo, não é encontrado livre na natureza, e sim no mineral barita. Seus compostos são usados em pequenas quantidades na produção de tintas e vidros, e também em foguetes pirotécnicos. Foi descoberto em 1808 pelo inglês Humphry Davy."
+ },
+ "element:Be": {
+  "generated_by": "claude (chat)",
+  "summary": "Berílio é um metal cinza, duro, leve, quebradiço e sólido em temperatura ambiente, mas tóxico. Ele é usado para aumentar a resistência de ligas metálicas, especialmente as de cobre, e para produzir giroscópios, molas de relógio e componentes de reatores nucleares. Foi descoberto em 1798 pelo francês Louis Nicolas Vauquelin, na forma de óxido presente no berilo e na esmeralda. O uso comercial exige controle rigoroso do pó, porque a inalação de substâncias com berílio pode causar uma doença crônica com risco de vida, chamada beriliose."
+ },
+ "element:Bh": {
+  "generated_by": "claude (chat)",
+  "summary": "O bóhrio é um elemento químico sintético e radioativo, que recebeu esse nome em homenagem a Niels Bohr. Provavelmente é um metal sólido de aspecto prateado. Ele foi sintetizado em 1976 por cientistas soviéticos em Dubna, bombardeando bismuto com íons pesados de cromo. Fora da pesquisa científica, nenhum uso é conhecido."
+ },
+ "element:Bi": {
+  "generated_by": "claude (chat)",
+  "summary": "O bismuto é um elemento químico de símbolo Bi, cujo nome vem do alemão Wismut, que significa massa branca. À temperatura ambiente é sólido, pesado, frágil e cristalino, de coloração rosácea, e se assemelha quimicamente ao arsênio e ao antimônio. Suas ligas são usadas em soldas e dispositivos para detectar incêndio, e seus compostos sem chumbo aparecem em cosméticos e procedimentos médicos. Sua existência foi demonstrada em 1753 pelo francês Claude Geoffroy Junine."
+ },
+ "element:Bk": {
+  "generated_by": "claude (chat)",
+  "summary": "O berquélio é um elemento químico metálico, sintético e transurânico, ou seja, mais pesado que o urânio. Ele foi descoberto em 1949 por uma equipe estadunidense na Universidade da Califórnia, em Berkeley, bombardeando amerício-241 com partículas alfa. Seu nome é uma homenagem à cidade de Berkeley. Fora da pesquisa científica, ele ainda não tem nenhuma aplicação comercial."
+ },
+ "element:Br": {
+  "generated_by": "claude (chat)",
+  "summary": "O bromo é um elemento que está no estado líquido em temperatura ambiente. Ele é vermelho, volátil, isto é, evapora com facilidade, e denso. Sua reatividade fica entre a do cloro e a do iodo. No estado líquido é perigoso para o tecido humano, e seus vapores irritam os olhos e a garganta. Ele é usado na fabricação de uma ampla variedade de compostos empregados na indústria e na agricultura."
+ },
+ "element:C": {
+  "generated_by": "claude (chat)",
+  "summary": "Carbono é um não metal sólido em temperatura ambiente, capaz de formar quatro ligações covalentes, ou seja, de compartilhar elétrons com outros átomos. Ele aparece em várias formas, chamadas alótropos, como a grafite, o diamante e o carbono amorfo. O diamante é transparente e o material mais duro que se conhece na natureza, enquanto a grafite é opaca, preta e macia a ponto de deixar traço no papel. O diamante tem baixíssima condutividade elétrica, e a grafite é excelente condutora. Ele foi um dos poucos elementos químicos conhecidos desde a Antiguidade."
+ },
+ "element:Ca": {
+  "generated_by": "claude (chat)",
+  "summary": "O cálcio é um metal de símbolo Ca. Ele foi isolado pela primeira vez em 1808, em forma impura, pelo químico britânico Humphry Davy. Para isso, Davy usou a eletrólise, processo que separa substâncias com corrente elétrica, de uma amálgama de mercúrio e cal, que é o óxido de cálcio. Amálgama é uma mistura de mercúrio com outro metal."
+ },
+ "element:Cd": {
+  "generated_by": "claude (chat)",
+  "summary": "O cádmio é um elemento químico de símbolo Cd, um metal branco azulado e relativamente pouco abundante. Ele é um dos metais mais tóxicos. Normalmente é encontrado em minas de zinco e é empregado principalmente na fabricação de pilhas. Foi descoberto em 1817 por Friedrich Stromeyer."
+ },
+ "element:Ce": {
+  "generated_by": "claude (chat)",
+  "summary": "O cério é um elemento químico de símbolo Ce, um metal da série das terras raras encontrado principalmente nos minerais monazita e bastnasita. À temperatura ambiente está no estado sólido, e é usado sobretudo em ligas para pedras de isqueiros e em eletrodos de grafite da indústria cinematográfica. Seu óxido é usado como catalisador, substância que acelera reações químicas, em fornos autolimpantes e na indústria do petróleo. Foi descoberto em 1803 pelo sueco Jöns Jacob Berzelius."
+ },
+ "element:Cf": {
+  "generated_by": "claude (chat)",
+  "summary": "O califórnio é um elemento químico metálico, sintético e transurânico, provavelmente de aspecto prateado. Foi descoberto em 1950 por pesquisadores da Universidade da Califórnia, em Berkeley. Seu principal uso é como fonte de nêutrons para analisar o solo terrestre e o de outros planetas. É o metal mais caro que pode ser comprado, custando cerca de US$ 27 milhões o grama."
+ },
+ "element:Cl": {
+  "generated_by": "claude (chat)",
+  "summary": "O cloro é um gás amarelo-esverdeado em condições normais, que forma moléculas de dois átomos. Ele tem grande afinidade eletrônica e forte ação oxidante, isto é, tende a retirar elétrons de outras substâncias. Quase todo o cloro da crosta terrestre aparece como cloreto em compostos, incluindo o sal de mesa. O cloro puro é produzido comercialmente a partir de salmoura, por meio de eletrólise, processo que usa corrente elétrica para separar substâncias."
+ },
+ "element:Cm": {
+  "generated_by": "claude (chat)",
+  "summary": "O cúrio é um metal sintético, ou seja, produzido pelo ser humano, de aparência prateada-branca. Ele foi descoberto em 1944 por uma equipe de estadunidenses, com Glenn Seaborg entre os integrantes, ao bombardear plutônio com partículas alfa, que são núcleos de hélio. Dois de seus isótopos, o cúrio-242 e o cúrio-244, podem ser usados como fontes de energia portátil, em marca-passos e em instrumentos de localização remota. Seu nome homenageia o casal Pierre e Marie Curie."
+ },
+ "element:Cn": {
+  "generated_by": "claude (chat)",
+  "summary": "O copernício, também chamado de copérnio, é um elemento químico sintético, de símbolo Cn, e transurânico, isto é, mais pesado que o urânio. É um elemento de transição. Antes de receber esse nome, era chamado de unúnbio, do latim \"um, um, dois\", ou de eka-mercúrio, por ser semelhante ao mercúrio."
+ },
+ "element:Co": {
+  "generated_by": "claude (chat)",
+  "summary": "O cobalto é um metal duro, brilhante e cinza, que na natureza aparece sobretudo combinado com outros elementos. Seus pigmentos dão cor azul intensa a vidros, cerâmicas e tintas. A maior parte é obtida como subproduto, isto é, resultado secundário, da mineração de cobre e níquel, e a República Democrática do Congo concentra a extração. Ele é usado principalmente em baterias de íons de lítio, em ligas resistentes ao desgaste e em ímãs."
+ },
+ "element:Cr": {
+  "generated_by": "claude (chat)",
+  "summary": "O cromo é um metal cinza, brilhante e duro, que pode ser quebradiço conforme a pureza e o processamento. Sua resistência à corrosão permite usá-lo em aços inoxidáveis, e uma fina camada de óxido o protege. Compostos de cromo(VI) são tóxicos e cancerígenos, enquanto os de cromo(III) costumam ser menos tóxicos, sem serem inofensivos. O cromo(III) está presente em alimentos, mas não há comprovação suficiente de que seja nutriente essencial para pessoas saudáveis."
+ },
+ "element:Cs": {
+  "generated_by": "claude (chat)",
+  "summary": "O césio é um elemento químico de símbolo Cs, um metal alcalino (grupo de metais muito reativos) macio e de cor prateada-dourada. Ele é um dos únicos cinco metais elementares que podem ficar líquidos à temperatura ambiente, e reage com a água mesmo em temperaturas muito baixas. Seu nome vem do latim caesius, que significa céu azul, e ele é obtido principalmente do mineral polucita. Desde 1967 é usado em relógios atômicos de alta precisão."
+ },
+ "element:Cu": {
+  "generated_by": "claude (chat)",
+  "summary": "O cobre é um metal avermelhado, que se molda e se estica com facilidade e conduz bem o calor e a eletricidade. Por isso é usado em fios, cabos e tubulações. Ele forma ligas como o bronze, com estanho, e o latão, com zinco. Nas construções, a superfície exposta ao ambiente pode ganhar uma pátina verde, camada que reduz a corrosão posterior. É um nutriente necessário em pequenas quantidades, mas o excesso pode causar danos, sobretudo ao fígado."
+ },
+ "element:Db": {
+  "generated_by": "claude (chat)",
+  "summary": "O dúbnio é um elemento químico artificial, de símbolo Db, altamente radioativo e não encontrado na crosta terrestre, a camada mais externa e sólida do planeta. Ele não tem aplicação conhecida. Seu isótopo mais estável, o Db-268, tem meia-vida de 16 horas, e o elemento apresenta elevada estabilidade em comparação com seus vizinhos da tabela periódica. Provavelmente é um sólido à temperatura ambiente."
+ },
+ "element:Ds": {
+  "generated_by": "claude (chat)",
+  "summary": "O darmstádtio, também escrito darmstádio ou darmstácio, é um elemento químico sintético, isto é, criado pelo ser humano, e tem símbolo Ds. Provavelmente é um metal sólido à temperatura ambiente."
+ },
+ "element:Dy": {
+  "generated_by": "claude (chat)",
+  "summary": "O disprósio é um elemento químico metálico de símbolo Dy, que à temperatura ambiente se encontra no estado sólido. Ele pertence às terras raras, um grupo de elementos químicos de características próximas entre si. É usado, junto com o vanádio e outros elementos, na composição de materiais para lasers. Foi identificado pela primeira vez em 1886, em Paris, pelo químico francês Paul Émile Lecoq de Boisbaudran."
+ },
+ "element:Er": {
+  "generated_by": "claude (chat)",
+  "summary": "O érbio é um elemento químico de símbolo Er, cujo nome homenageia a cidade de Ytterby, na Suécia, onde foi encontrado pela primeira vez. À temperatura ambiente encontra-se no estado sólido e faz parte do grupo dos lantanídios, ou terras raras. É usado em filtros fotográficos e em amplificadores ópticos, e seu óxido serve para colorir vidros e esmaltes. Foi descoberto em 1843 pelo sueco Carl Gustaf Mosander, a partir do mineral gadolinita."
+ },
+ "element:Es": {
+  "generated_by": "claude (chat)",
+  "summary": "O einstênio é um elemento químico metálico, radioativo e transurânico, que recebeu esse nome em homenagem a Albert Einstein. Ele foi identificado em 1952 nos destroços deixados pela explosão da primeira bomba de hidrogênio. É produzido em maiores quantidades em reatores nucleares de alta potência, mas não tem usos comerciais conhecidos. Como todos os elementos sintéticos transurânicos, é altamente radioativo e muito perigoso à saúde."
+ },
+ "element:Eu": {
+  "generated_by": "claude (chat)",
+  "summary": "O európio é um elemento químico de símbolo Eu, cujo nome homenageia o continente europeu. É um metal da série das terras raras, de cor branco-prateada, bastante dúctil e o mais reativo desse grupo. Como metal puro, ainda não tem aplicação, mas seu óxido é usado em cinescópios de televisores coloridos. Foi descoberto em 1901 por Eugène-Anatole Demarçay."
+ },
+ "element:F": {
+  "generated_by": "claude (chat)",
+  "summary": "O flúor é um elemento químico que, em forma de gás amarelo-pálido, é muito tóxico e exige cuidados no manuseio. Seus compostos têm usos variados, como na fabricação de aço e alumínio, na indústria nuclear e em medicamentos. O fluoreto, forma do flúor presente em sais dissolvidos, ajuda a prevenir a cárie e está em cremes dentais e, em parte dos sistemas públicos, na água tratada. Excesso de exposição pode causar fluorose dentária e, em doses maiores, outros danos à saúde."
+ },
+ "element:Fe": {
+  "generated_by": "claude (chat)",
+  "summary": "O ferro é um metal cinza-prateado quando sua superfície está limpa, e compõe grande parte do núcleo da Terra. Ele ocupa o quarto lugar entre os elementos mais abundantes da crosta terrestre. Com pequenas quantidades de carbono, forma o aço e o ferro fundido, usados em estruturas, máquinas, veículos e ferramentas. Ao reagir com água e oxigênio, produz a ferrugem, uma camada que pode se desprender e expor novas partes do metal à corrosão."
+ },
+ "element:Fl": {
+  "generated_by": "claude (chat)",
+  "summary": "O fleróvio é um elemento químico sintético, de símbolo Fl, transurânico e radioativo, provavelmente metálico e de aspecto prateado. Foi sintetizado por uma equipe de cientistas russos da cidade de Dubna, em 1999. Junto com o moscóvio, ele faz parte da chamada \"ilha de estabilidade\", um conjunto de elementos que, em teoria, deveriam ser mais estáveis do que os vizinhos. O nome foi adotado oficialmente pela IUPAC em 2012."
+ },
+ "element:Fm": {
+  "generated_by": "claude (chat)",
+  "summary": "O férmio é um elemento químico sintético, radioativo, metálico e transurânico, que recebeu esse nome em homenagem a Enrico Fermi. Ele foi descoberto em 1955 por uma equipe liderada por Albert Ghiorso e é produzido bombardeando plutônio com nêutrons. Fora da pesquisa científica básica, ainda não foi encontrado nenhum uso para ele."
+ },
+ "element:Fr": {
+  "generated_by": "claude (chat)",
+  "summary": "O frâncio é um elemento químico metálico e altamente radioativo, ou seja, que emite radiação de forma espontânea. Ele é o segundo elemento menos abundante na natureza, logo depois do ástato, e fora do laboratório é extremamente raro. Foi descoberto em 1939 por Marguerite Perey e recebeu esse nome em homenagem à França."
+ },
+ "element:Ga": {
+  "generated_by": "claude (chat)",
+  "summary": "O gálio é um metal que fica líquido em temperaturas um pouco mais altas que a ambiente. Na forma metálica, é usado na produção de espelhos, em ligas de baixo ponto de fusão, isto é, que derretem em temperatura baixa, e em termômetros. Seu composto arsenieto de gálio é empregado na fabricação de circuitos integrados e diodos, componentes eletrônicos que deixam a corrente passar em um só sentido."
+ },
+ "element:Gd": {
+  "generated_by": "claude (chat)",
+  "summary": "O gadolínio é um elemento químico de símbolo Gd, nomeado em homenagem ao químico Johan Gadolin. À temperatura ambiente encontra-se no estado sólido e faz parte do grupo das terras raras, nome dado a um conjunto de elementos químicos semelhantes entre si. Foi descoberto em 1880 por Jean Charles Galissard de Marignac."
+ },
+ "element:Ge": {
+  "generated_by": "claude (chat)",
+  "summary": "O germânio é um sólido em temperatura ambiente, classificado como semimetal, isto é, com propriedades entre as dos metais e as dos não metais. Sua principal aplicação é como semicondutor em eletrônica, material que controla a passagem de eletricidade. Ele também é usado na produção de fibras ópticas e em equipamentos de visão noturna. Como seu alto custo limita o uso, estuda-se a substituição por materiais mais econômicos."
+ },
+ "element:H": {
+  "generated_by": "claude (chat)",
+  "summary": "Hidrogênio é o elemento químico menos denso que existe. Ele geralmente aparece na forma de gás diatômico H₂, que é inflamável, incolor, inodoro e insolúvel em água. É o mais abundante do Universo, e as estrelas da sequência principal são compostas sobretudo de hidrogênio em estado de plasma, gás superaquecido. Na Terra, porém, é relativamente raro, e costuma ser produzido industrialmente a partir do gás natural. Sua maior parte é usada no próprio local de produção, principalmente no aprimoramento de combustíveis fósseis e na fabricação de amônia, para fertilizantes."
+ },
+ "element:He": {
+  "generated_by": "claude (chat)",
+  "summary": "Hélio é um gás nobre, incolor e inodoro, que permanece gasoso em temperatura ambiente. Antes se pensava que os gases nobres não formavam compostos, mas, sob pressão de cerca de 300 GPa junto com o sódio, o hélio forma a helida de sódio, composto estável em alta pressão. Ele tem o menor ponto de evaporação de todos os elementos e só pode ser solidificado sob pressões muito grandes. Na atmosfera terrestre, aparece apenas em traços, mas em alguns depósitos naturais de gás existe em quantidade suficiente para exploração."
+ },
+ "element:Hf": {
+  "generated_by": "claude (chat)",
+  "summary": "O háfnio é um elemento químico de símbolo Hf, cujo nome homenageia Hafnia, nome latino da cidade de Copenhague. É um metal de transição que, à temperatura ambiente, está no estado sólido. Forma ligas com o tungstênio, usadas em filamentos de lâmpadas e em eletrodos. Também é usado em barras de controle de reatores nucleares, por sua alta capacidade de absorver nêutrons (partículas do núcleo atômico). Foi descoberto em 1923 por George de Hevesy e Dirk Coster."
+ },
+ "element:Hg": {
+  "generated_by": "claude (chat)",
+  "summary": "O mercúrio é um metal líquido à temperatura ambiente, conhecido desde a Grécia Antiga. Também é chamado de azougue, hidrargírio ou prata-viva, e seu símbolo Hg vem de uma palavra grega que significa prata líquida. Entre os seis elementos que ficam líquidos à temperatura ambiente ou perto dela, apenas o mercúrio e o bromo são líquidos nas condições padrão. Normalmente é usado em termômetros, barômetros, lâmpadas fluorescentes e como catalisador em reações químicas."
+ },
+ "element:Ho": {
+  "generated_by": "claude (chat)",
+  "summary": "O hólmio é um elemento químico de símbolo Ho, com nome derivado de Holmia, termo ligado a Estocolmo, cidade natal do descobridor. É relativamente macio e maleável, de aspecto branco-prateado e resistente à corrosão no ar seco. É uma terra rara encontrada nos minerais monazita e gadolinita, usada para gerar campos magnéticos e na produção de lasers. Foi descoberto em 1878 pelos químicos suíços Marc Delafontaine e Jacques-Louis Soret."
+ },
+ "element:Hs": {
+  "generated_by": "claude (chat)",
+  "summary": "O hássio é um elemento químico artificial, ou seja, criado pelo ser humano em laboratório, e seu símbolo é Hs. Provavelmente ele é um sólido à temperatura ambiente. Ele não é encontrado na crosta terrestre, a camada mais externa e sólida do planeta."
+ },
+ "element:I": {
+  "generated_by": "claude (chat)",
+  "summary": "O iodo é um elemento químico de símbolo I e um halogênio, grupo que inclui o flúor, o cloro e o bromo. À temperatura ambiente forma um sólido cinza-escuro com brilho metálico, que libera um vapor violeta. Pequenas quantidades de iodo são necessárias à produção de hormônios da tireoide, e sua falta pode causar bócio. Seus compostos são usados em antissépticos, meios de contraste radiológico e medicamentos, e Chile e Japão fornecem a maior parte do iodo do mundo."
+ },
+ "element:In": {
+  "generated_by": "claude (chat)",
+  "summary": "O índio é um elemento químico de símbolo In, um metal pouco abundante, maleável (que se deforma sem quebrar) e de fácil fusão. Quimicamente, é parecido com o alumínio e o gálio, mas se assemelha mais ao zinco. Sua principal fonte são as minas de zinco, e ele é usado em telas de cristais líquidos e em películas delgadas que servem como lubrificantes. Foi descoberto em 1863 por Ferdinand Reich e Theodor Richter, que procuravam tálio em minas de zinco."
+ },
+ "element:Ir": {
+  "generated_by": "claude (chat)",
+  "summary": "O irídio é um elemento químico de símbolo Ir, cujo nome vem do latim iris, que significa íris ou arco-íris. É um metal de transição duro, frágil, pesado e de cor branco-prateada, sólido à temperatura ambiente. Ele é empregado em ligas de alta resistência, capazes de suportar temperaturas elevadas, e é muito resistente à corrosão. Por ser pouco abundante, é encontrado na natureza associado ao ósmio e à platina. Ele e o ósmio estão entre os elementos mais densos."
+ },
+ "element:K": {
+  "generated_by": "claude (chat)",
+  "summary": "O potássio é um metal de cor branco-prateada, muito reativo, que se oxida rapidamente com o oxigênio do ar. Ele reage bastante com a água e se parece quimicamente com o sódio. Está presente principalmente em águas salgadas e em outros minerais, e é essencial para o crescimento das plantas. Também é um elemento essencial para o organismo humano, encontrado em muitas hortaliças, e é empregado em células fotoelétricas, que transformam luz em corrente elétrica."
+ },
+ "element:Kr": {
+  "generated_by": "claude (chat)",
+  "summary": "O crípton é um gás nobre, ou seja, um tipo de gás que quase não reage com outras substâncias. Em temperatura ambiente, ele se encontra no estado gasoso. Sua principal aplicação é na fabricação de lâmpadas incandescentes e fluorescentes. O nome vem do grego e significa oculto."
+ },
+ "element:La": {
+  "generated_by": "claude (chat)",
+  "summary": "O lantânio é um elemento químico de símbolo La, um metal de transição interna do grupo das terras raras. À temperatura ambiente ele está no estado sólido e é encontrado principalmente em minerais de terras raras, junto com o cério. É dúctil, ou seja, pode ser esticado em fios, e maleável, sendo usado sobretudo em ligas para lentes especiais e pedras de isqueiros. Foi descoberto em 1839 por Carl Gustav Mosander, em Estocolmo, na Suécia."
+ },
+ "element:Li": {
+  "generated_by": "claude (chat)",
+  "summary": "Lítio é um metal mais leve e menos denso que os demais elementos sólidos, e seu nome vem do grego líthos, que significa pedra. Por ser muito reativo e inflamável, costuma ser guardado em óleo mineral. Quando é usinado, apresenta brilho, mas em contato com o ar ou com a água sua superfície se corrói e fica cinza-prateada com manchas pretas. Como reage facilmente, não é encontrado puro na natureza, mas em compostos iônicos presentes em minerais, na água do mar e nas argilas. Em escala industrial, é isolado por eletrólise, processo que usa corrente elétrica para separar substâncias, de uma mistura de cloreto de lítio e cloreto de potássio."
+ },
+ "element:Lr": {
+  "generated_by": "claude (chat)",
+  "summary": "O laurêncio, também chamado de lawrêncio, é um elemento químico sintético, radioativo, transurânico e de vida curta, que recebeu esse nome em homenagem a Ernest O. Lawrence. Ele foi sintetizado em 1961, no laboratório de Berkeley, na Califórnia, a partir do califórnio bombardeado com íons de boro, por uma equipe liderada por Albert Ghiorso. Ele é considerado o último elemento dos actinídeos."
+ },
+ "element:Lu": {
+  "generated_by": "claude (chat)",
+  "summary": "O lutécio é um elemento químico de símbolo Lu, cujo nome vem do latim Lutetia, antigo nome da cidade de Paris, na França. À temperatura ambiente encontra-se no estado sólido e faz parte do grupo das terras raras. Por ser muito caro, sua aplicação é limitada, embora tenha alguns usos na indústria do petróleo. Foi descoberto em 1878 por Jean-Charles Marignac."
+ },
+ "element:Lv": {
+  "generated_by": "claude (chat)",
+  "summary": "O livermório é um elemento químico sintético, de símbolo Lv, transurânico, radioativo e superpesado. Antes de receber esse nome, oficializado pela IUPAC em 2012, ele era conhecido como ununhéxio, seu nome sistemático provisório. Provavelmente é um metal sólido de aspecto prateado. A descoberta foi relatada por cientistas norte-americanos em 1999 e por russos em 2001."
+ },
+ "element:Mc": {
+  "generated_by": "claude (chat)",
+  "summary": "O moscóvio é um elemento químico sintético, de símbolo Mc, transurânico e radioativo, provavelmente metálico e sólido. Sua descoberta foi anunciada no início de 2004 por cientistas russos e norte-americanos. Em setembro de 2013, pesquisadores suecos da Universidade de Lund também conseguiram criar o mesmo elemento, confirmando o resultado de 2004. Em 2015, a IUPAC e a IUPAP confirmaram a descoberta, e em 2016 a IUPAC sugeriu o nome moscóvio."
+ },
+ "element:Md": {
+  "generated_by": "claude (chat)",
+  "summary": "O mendelévio é um elemento químico metálico, radioativo e transurânico, que recebeu esse nome em homenagem ao químico russo Dmitri Mendeleev. Ele foi sintetizado, isto é, produzido artificialmente, pela primeira vez em 1955 por uma equipe de cientistas norte-americanos liderada por Albert Ghiorso. Por isso, ele é um elemento sintético, criado pelo ser humano."
+ },
+ "element:Mg": {
+  "generated_by": "claude (chat)",
+  "summary": "O magnésio é um metal sólido em condições ambientes e um dos elementos mais abundantes da crosta terrestre. Ele é o terceiro elemento mais abundante na água do mar, pois seus íons se dissolvem bem na água. Seu uso principal é misturado ao alumínio para formar uma liga, ou seja, um material formado por dois metais. Ele também é usado em flashes fotográficos, pirotecnia e bombas incendiárias."
+ },
+ "element:Mn": {
+  "generated_by": "claude (chat)",
+  "summary": "O manganês é um metal cinza-prateado, duro e quebradiço, encontrado sobretudo em minerais e frequentemente junto ao ferro. Sua principal aplicação é na produção de aço, em que ajuda a remover enxofre e oxigênio e a ajustar a resistência e o desgaste. Ele também entra em ligas de alumínio, pilhas, baterias e fertilizantes. Em pequenas quantidades, é um nutriente necessário ao ser humano, presente em enzimas, que são proteínas que aceleram reações do organismo."
+ },
+ "element:Mo": {
+  "generated_by": "claude (chat)",
+  "summary": "O molibdênio é um metal prateado acinzentado, com alto ponto de fusão, isto é, que só derrete em temperaturas bem elevadas. É empregado principalmente em aços e outras ligas metálicas, além de catalisadores, substâncias que aceleram reações químicas. Seu nome vem de minerais que eram confundidos com minérios de chumbo. Ele é um micronutriente essencial para os seres humanos, e faz parte de enzimas que participam do metabolismo do nitrogênio e do enxofre."
+ },
+ "element:Mt": {
+  "generated_by": "claude (chat)",
+  "summary": "O meitnério é um elemento químico sintético, de símbolo Mt. Seu isótopo mais estável, o Mt-266, tem meia-vida de 3,4 milissegundos, um tempo muito curto. É um metal de transição, provavelmente sólido à temperatura ambiente. Ele não é encontrado na crosta terrestre e só é obtido, em laboratório, por meio de reações de fusão nuclear."
+ },
+ "element:N": {
+  "generated_by": "claude (chat)",
+  "summary": "O nitrogênio é um elemento químico que forma um gás incolor, sem cheiro e sem sabor, presente em 78,08% do volume do ar atmosférico. Esse gás é principalmente inerte, ou seja, quase não reage, e não participa da combustão nem da respiração. O elemento é comum no Universo, mas na Terra é relativamente raro, porque seus compostos mais usuais são muito voláteis, isto é, evaporam com facilidade."
+ },
+ "element:Na": {
+  "generated_by": "claude (chat)",
+  "summary": "O sódio é um metal sólido em temperatura ambiente, macio, de cor branca e ligeiramente prateada. Ele é um elemento essencial, e compõe o cloreto de sódio, o sal comum, necessário para a vida. Na síntese orgânica, que produz compostos químicos, o sódio metálico é usado como agente redutor, isto é, cede elétrons nas reações."
+ },
+ "element:Nb": {
+  "generated_by": "claude (chat)",
+  "summary": "O nióbio é um elemento sólido em condições normais, usado principalmente em ligas de aço para a produção de tubos que conduzem fluidos. Ele tem propriedades parecidas com as do tântalo, por isso os dois são difíceis de distinguir. O nome vem de Níobe, personagem da mitologia grega. Por quase um século, os nomes nióbio e colúmbio foram usados como sinônimos, e o termo colúmbio ainda aparece na metalurgia dos Estados Unidos."
+ },
+ "element:Nd": {
+  "generated_by": "claude (chat)",
+  "summary": "O neodímio é um elemento químico de símbolo Nd, e seu nome vem das palavras gregas neo, que significa novo, e dydimos, que significa gêmeo. À temperatura ambiente ele está no estado sólido. Faz parte do grupo das terras raras, nome dado a um conjunto de elementos químicos muito parecidos entre si."
+ },
+ "element:Ne": {
+  "generated_by": "claude (chat)",
+  "summary": "O neônio é um gás incolor, inodoro e quimicamente inerte, ou seja, quase não reage com outras substâncias. Sua densidade é de cerca de dois terços da do ar. A maior parte do neônio do cosmos se formou dentro de estrelas, pela fusão nuclear. Na Terra ele é escasso, com cerca de 18,2 ppm do volume da atmosfera, pois escapa facilmente para o ar."
+ },
+ "element:Nh": {
+  "generated_by": "claude (chat)",
+  "summary": "O nihônio, também chamado de nipônio, é um elemento químico sintético de símbolo Nh, provavelmente um sólido de aspecto prateado. Sua descoberta foi anunciada no início de 2004 por uma equipe de cientistas russos e norte-americanos. Em 2015, a IUPAC (União Internacional de Química Pura e Aplicada) e a IUPAP confirmaram a descoberta, e em 2016 a IUPAC sugeriu o nome nihonium para este elemento."
+ },
+ "element:Ni": {
+  "generated_by": "claude (chat)",
+  "summary": "O níquel é um metal duro, de brilho branco-prateado com leve tom dourado. Embora seja reativo, peças maiores reagem lentamente com o ar, porque uma camada superficial de óxido dificulta a corrosão. Na crosta terrestre ele é raro em estado nativo e costuma aparecer em depósitos de sulfetos, sobretudo pentlandita. Perto da temperatura ambiente, é ferromagnético, isto é, é atraído por ímãs, assim como o ferro e o cobalto."
+ },
+ "element:No": {
+  "generated_by": "claude (chat)",
+  "summary": "O nobélio é um elemento químico metálico, radioativo e transurânico, que recebeu esse nome em homenagem a Alfred Nobel. Ele é sintetizado bombardeando cúrio-248 ou califórnio-249 com íons de carbono. Foi identificado pela primeira vez em 1958 por uma equipe liderada por Albert Ghiorso e Glenn T. Seaborg."
+ },
+ "element:Np": {
+  "generated_by": "claude (chat)",
+  "summary": "O neptúnio é um elemento químico sintético, ou seja, produzido pelo ser humano, e se encontra no estado sólido à temperatura ambiente. Ele é metálico, radioativo e prateado, podendo ser usado na composição de equipamentos para detectar nêutrons e como combustível nuclear. Seu isótopo mais estável, uma das versões do elemento, é um subproduto de reatores nucleares e da produção de plutônio, e o neptúnio aparece em minérios de urânio. Seu primeiro isótopo foi sintetizado em 1940, na Universidade da Califórnia, em Berkeley, por Edwin McMillan e Philip Abelson."
+ },
+ "element:O": {
+  "generated_by": "claude (chat)",
+  "summary": "O oxigênio é um elemento químico que forma um gás incolor, sem cheiro e sem sabor, essencial para sustentar a vida na Terra. Ele é um não metal muito reativo, que se combina com a maioria dos outros elementos, formando principalmente óxidos. Por ser comburente, ou seja, por ajudar outras substâncias a queimar, o gás não é combustível por si só. Ele compõe cerca de 20,8% da atmosfera e é o elemento mais abundante da crosta terrestre, presente em compostos."
+ },
+ "element:Og": {
+  "generated_by": "claude (chat)",
+  "summary": "O oganessônio, também chamado de oganésson, é um elemento químico sintético e superpesado, de símbolo Og. Antes de receber esse nome, era chamado de ununóctio. Em 2015, a IUPAC e a IUPAP confirmaram sua descoberta, e em 28 de novembro de 2016 o nome foi oficializado, em homenagem ao físico nuclear russo Yuri Oganessian."
+ },
+ "element:Os": {
+  "generated_by": "claude (chat)",
+  "summary": "O ósmio é um elemento químico de símbolo Os, um metal de transição do grupo da platina que, à temperatura ambiente, está no estado sólido. Normalmente ele é considerado o elemento mais denso, com densidade medida de 22,59 g/cm³. Uma liga de ósmio e irídio serve para implantes cirúrgicos, e seu óxido ajuda a visualizar tecidos em microscópio eletrônico. Foi descoberto em 1802 por Smithson Tennant, ao analisar resíduos de platina."
+ },
+ "element:P": {
+  "generated_by": "claude (chat)",
+  "summary": "O fósforo é um não metal muito reativo, cujo nome vem do grego e significa portador de luz. Em contato com o oxigênio do ar, ele se oxida sozinho e emite luz, por isso não é encontrado puro na natureza. Aparece combinado em fosfatos, inclusive nos seres vivos. As plantas o absorvem pelas raízes, e assim ele entra na cadeia alimentar. Foi descoberto em 1669 por Henning Brand."
+ },
+ "element:Pa": {
+  "generated_by": "claude (chat)",
+  "summary": "O protactínio é um elemento químico de símbolo Pa e se encontra no estado sólido à temperatura ambiente. Hoje ele não tem nenhum uso fora da pesquisa científica básica, isto é, dos estudos feitos para entender os fenômenos da natureza. Foi identificado pela primeira vez em 1913 por Kasimir Fajans e O. H. Göhring."
+ },
+ "element:Pb": {
+  "generated_by": "claude (chat)",
+  "summary": "O chumbo é um elemento químico de símbolo Pb, um metal tóxico, denso, macio e maleável, mas mau condutor de eletricidade. Quando recém-cortado tem cor branco-azulada, mas escurece e fica acinzentado ao ser exposto ao ar. É usado na construção civil, em baterias de ácido, em munição e como proteção contra raios X e gama, além de compor ligas para soldas e fusíveis. É conhecido e usado desde a Antiguidade, tendo sido trabalhado por egípcios e romanos."
+ },
+ "element:Pd": {
+  "generated_by": "claude (chat)",
+  "summary": "O paládio é um metal branco-prateado, parecido com a platina, que não se oxida em contato com o ar. Ele consegue reter até 900 vezes o seu volume em gás hidrogênio, o que serve para purificar esse gás. É usado em ligas para odontologia, em contatos elétricos, como os de relés, e como catalisador, substância que acelera reações químicas."
+ },
+ "element:Pm": {
+  "generated_by": "claude (chat)",
+  "summary": "O promécio é um elemento químico de símbolo Pm, com nome em homenagem ao titã grego Prometeu. À temperatura ambiente encontra-se no estado sólido e faz parte do grupo das terras raras. Sua principal aplicação é como emissor de radiação beta, usada para produzir medidores de espessura. Sua existência só foi comprovada em 1945, durante a análise de subprodutos da fissão do urânio."
+ },
+ "element:Po": {
+  "generated_by": "claude (chat)",
+  "summary": "O polônio é um elemento químico de símbolo Po, que à temperatura ambiente está no estado sólido. Quando misturado ou ligado ao berílio, pode ser usado como fonte de nêutrons, partículas presentes no núcleo dos átomos. Foi descoberto em 1898 por Pierre e Marie Curie, e seu nome homenageia a Polônia, terra natal de Marie."
+ },
+ "element:Pr": {
+  "generated_by": "claude (chat)",
+  "summary": "O praseodímio é um elemento químico de símbolo Pr, cujo nome combina as palavras gregas para verde e gêmeo. Faz parte das terras raras e, à temperatura ambiente, está no estado sólido. Ele é usado em ligas de alta resistência para componentes de motores de avião e em filamentos de projetores de cinema. Foi isolado em 1885 pelo químico austríaco barão Carl Auer von Welsbach, a partir do didímio."
+ },
+ "element:Pt": {
+  "generated_by": "claude (chat)",
+  "summary": "A platina é um elemento químico de símbolo Pt, cujo nome vem do espanhol platina, que significa pequena prata. É um metal denso, maleável, pouco reativo e de cor prateada, com grande resistência à corrosão. Ela se encontra principalmente em depósitos de minérios de níquel e cobre, sobretudo na África do Sul, que responde por 80% da produção mundial. Ela é escassa na crosta terrestre."
+ },
+ "element:Pu": {
+  "generated_by": "claude (chat)",
+  "summary": "O plutônio é um elemento químico metálico, radioativo, frágil e muito denso, de cor prateada-branca. Ele aparece em poucas quantidades junto a minérios de urânio, onde se forma naturalmente quando átomos de urânio capturam nêutrons. Hoje a maior parte dele vem de reatores nucleares, onde nêutrons liberados em fissões são capturados por átomos de urânio-238. Como toda substância radioativa, manusear plutônio é uma atividade perigosa."
+ },
+ "element:Ra": {
+  "generated_by": "claude (chat)",
+  "summary": "O rádio é um metal sólido à temperatura ambiente e altamente radioativo, ou seja, libera radiação de forma natural. Ele é encontrado em minerais de urânio, como a pechblenda, e suas aplicações vêm justamente dessa radioatividade. Foi usado em medicina, mas acabou substituído por radioisótopos mais eficientes, que são formas radioativas de um mesmo elemento. Marie Curie e seu marido, Pierre Curie, o descobriram em 1898."
+ },
+ "element:Rb": {
+  "generated_by": "claude (chat)",
+  "summary": "O rubídio é um metal leve, de cor branco-prateada, altamente reativo e que se oxida muito rápido no ar. Seus compostos têm aplicações químicas e eletrônicas. O metal é facilmente vaporizado, o que o torna alvo frequente de manipulação de átomos com laser. Nenhum ser vivo conhecido precisa de rubídio, mas seus íons, átomos com carga elétrica, são aproveitados por plantas e células animais de modo parecido com o potássio."
+ },
+ "element:Re": {
+  "generated_by": "claude (chat)",
+  "summary": "O rênio é um elemento químico de símbolo Re, um metal de transição branco-prateado, pesado e sólido à temperatura ambiente. Ele é raramente encontrado na natureza e obtido como subproduto do processamento de minerais de molibdênio. É empregado principalmente em catalisadores, substâncias que aceleram reações químicas. A primeira imagem de ligação e ruptura de átomos foi feita com átomos de rênio, porque, devido ao seu número atômico alto, eles são mais fáceis de visualizar."
+ },
+ "element:Rf": {
+  "generated_by": "claude (chat)",
+  "summary": "O rutherfórdio é um elemento químico de símbolo Rf e altamente radioativo, com a maioria dos isótopos tendo meia-vida, ou seja, tempo para metade dos átomos se transformar, abaixo de 70 segundos. Por isso, ele não tem nenhuma aplicação conhecida e pouco se sabe sobre ele. Trata-se do primeiro transactinídeo, isto é, elemento depois dos actinídeos, e espera-se que tenha propriedades químicas parecidas com as do háfnio."
+ },
+ "element:Rg": {
+  "generated_by": "claude (chat)",
+  "summary": "O roentgênio é um elemento químico de símbolo Rg e um dos átomos mais pesados. Inicialmente ele foi chamado de ununúnio, que vem do latim e significa \"um, um, um\", e também de eka-ouro, por ser semelhante ao ouro. Seu símbolo anterior era Uuu."
+ },
+ "element:Rh": {
+  "generated_by": "claude (chat)",
+  "summary": "O ródio é um metal de transição pouco abundante, que está no estado sólido em temperatura ambiente. Ele normalmente é encontrado em minas de platina, metal com o qual forma ligas de alta resistência. É empregado como catalisador, substância que acelera reações químicas."
+ },
+ "element:Rn": {
+  "generated_by": "claude (chat)",
+  "summary": "O radônio é um elemento químico de símbolo Rn e, diferentemente de outros produtos da desintegração do urânio, é gasoso. Ele pertence aos gases nobres e se liberta de solos, rochas, materiais de construção e água. Durante seu decaimento natural, ou seja, sua transformação em outros elementos, emite partículas alfa, beta e radiação gama. Em Portugal, segundo o ITN, a radioatividade do radônio equivale em média a 56,7% da radiação ionizante a que uma pessoa está exposta."
+ },
+ "element:Ru": {
+  "generated_by": "claude (chat)",
+  "summary": "O rutênio é um metal de transição pouco abundante, normalmente encontrado em minas de platina. Ele é empregado como catalisador, substância que acelera reações químicas, e em ligas de alta resistência com platina ou paládio. Seu nome vem de Rutênia, antigo estado eslavo da Idade Média. À temperatura ambiente, encontra-se no estado sólido."
+ },
+ "element:S": {
+  "generated_by": "claude (chat)",
+  "summary": "O enxofre é um não metal sólido, de cor amarela, sem sabor e sem cheiro próprio. O cheiro associado a ele vem de compostos voláteis, como o sulfeto de hidrogênio, e ele aparece em minerais e, às vezes, puro em regiões vulcânicas. Ele é essencial para todos os seres vivos e faz parte de muitos aminoácidos, moléculas que formam as proteínas. É usado em fertilizantes, pólvora, medicamentos laxantes, palitos de fósforo e inseticidas."
+ },
+ "element:Sb": {
+  "generated_by": "claude (chat)",
+  "summary": "O antimônio, também chamado estíbio, é um elemento químico de símbolo Sb. É um semimetal, isto é, tem características intermediárias entre as dos metais e as dos não metais, e à temperatura ambiente está no estado sólido. Ele é empregado principalmente em ligas metálicas e em alguns de seus compostos, que dão resistência ao fogo, e também aparece em pinturas, cerâmicas, esmaltes e fogos de artifício."
+ },
+ "element:Sc": {
+  "generated_by": "claude (chat)",
+  "summary": "O escândio é um metal sólido em temperatura ambiente, parecido com os lantanídeos, uma série de elementos de características semelhantes. Ele faz parte das chamadas terras raras e é encontrado em alguns minerais da Escandinávia, região que deu nome ao elemento. Ele tem aplicações aeroespaciais, e seu óxido é usado em lâmpadas de vapor de mercúrio. Seu isótopo Sc-46 é empregado no craqueamento do petróleo, processo que quebra moléculas grandes em moléculas menores."
+ },
+ "element:Se": {
+  "generated_by": "claude (chat)",
+  "summary": "O selênio pode aparecer como pó vermelho, sólido negro ou cristais cinzentos com brilho metálico. Suas propriedades semicondutoras, isto é, de conduzir eletricidade de forma controlada, permitem converter luz ou raios X em sinais elétricos. Por isso ainda é usado em detectores radiográficos e células solares. Pequenas quantidades são necessárias à alimentação humana, mas o excesso pode causar selenose, com danos aos cabelos e às unhas."
+ },
+ "element:Sg": {
+  "generated_by": "claude (chat)",
+  "summary": "O seabórgio é um elemento químico sintético, de símbolo Sg, que recebeu esse nome em homenagem a Glenn T. Seaborg. Também é chamado de eka-tungstênio, por estar localizado abaixo do tungstênio na tabela periódica. Ele é radioativo, provavelmente metálico e de aspecto prateado. Foi sintetizado em 1974, por uma equipe soviética em Dubna e por outra norte-americana em Berkeley, e seu isótopo mais estável tem meia-vida de 21 segundos."
+ },
+ "element:Si": {
+  "generated_by": "claude (chat)",
+  "summary": "O silício é um sólido cristalino, duro e quebradiço, classificado como semimetal, isto é, com propriedades entre as dos metais e as dos não metais. Ele também é semicondutor, ou seja, conduz eletricidade apenas em certas condições. Quase todo o silício da Terra está combinado com outros elementos, sobretudo na sílica e nos silicatos, presentes em areia, quartzo e argilas. Esses minerais formam mais de 90% da crosta e são matéria-prima para vidro, cerâmica e cimento."
+ },
+ "element:Sm": {
+  "generated_by": "claude (chat)",
+  "summary": "O samário é um elemento químico de símbolo Sm, que à temperatura ambiente se encontra no estado sólido. Pertence ao grupo das terras raras, um conjunto de elementos químicos muito semelhantes entre si. É utilizado em lâmpadas de eletrodos de carbono da indústria cinematográfica. Foi descoberto em 1879 pelo francês Lecoq de Boisbaudran."
+ },
+ "element:Sn": {
+  "generated_by": "claude (chat)",
+  "summary": "O estanho é um elemento químico de símbolo Sn, um metal cinzento-prateado, macio e fácil de dobrar ou cortar. Quando dobrada, uma barra de estanho produz um estalido chamado grito do estanho, causado por mudanças na organização de seus cristais. Ele resiste à oxidação no ar e na água, por isso serve como revestimento protetor de outros metais. Entre suas aplicações estão as soldas e os revestimentos de aço para embalagens de alimentos."
+ },
+ "element:Sr": {
+  "generated_by": "claude (chat)",
+  "summary": "O estrôncio é um sólido em temperatura ambiente, abundante na natureza na forma de sulfatos e carbonatos. Sua principal aplicação é em cristais para tubos de raios catódicos de televisores coloridos. Ele também é usado em fogos de artifício. Além disso, já foi detectado no espaço, após a fusão de duas estrelas de nêutrons."
+ },
+ "element:Ta": {
+  "generated_by": "claude (chat)",
+  "summary": "O tântalo, também chamado tantálio, é um elemento químico de símbolo Ta e um metal de transição raro. Ele tem cor azul-acinzentada, é duro, tem brilho metálico e resiste muito bem à corrosão. Por ser fisiologicamente inerte, ou seja, não reage com o organismo, é usado em instrumentos cirúrgicos e implantes. É encontrado no mineral tantalita e foi descoberto em 1802 por Anders Gustaf Ekeberg."
+ },
+ "element:Tb": {
+  "generated_by": "claude (chat)",
+  "summary": "O térbio é um elemento químico de símbolo Tb que, à temperatura ambiente, se encontra no estado sólido. Ele pertence às chamadas terras raras, elementos químicos de características próximas entre si. É usado em ligas metálicas para a produção de dispositivos eletrônicos. Foi descoberto pelo químico sueco Carl Gustaf Mosander em 1843."
+ },
+ "element:Tc": {
+  "generated_by": "claude (chat)",
+  "summary": "O tecnécio é um metal cinza-prateado, radioativo e obtido de forma sintética, ou seja, produzido pelo ser humano. Foi o primeiro elemento feito artificialmente pelo homem. Sua principal aplicação é em medicina nuclear, em técnicas de diagnóstico. Ele também é usado na indústria metalúrgica, principalmente em ligas. Seu nome vem do grego technetos, que significa artificial."
+ },
+ "element:Te": {
+  "generated_by": "claude (chat)",
+  "summary": "O telúrio é um elemento químico de símbolo Te e um semimetal, isto é, tem características entre as dos metais e as dos não metais. À temperatura ambiente ele está no estado sólido. É usado principalmente em ligas metálicas e como semicondutor, material que conduz eletricidade apenas em certas condições. Foi descoberto em 1782 ou 1783 no mineral calaverita por Franz Joseph Müller von Reichenstein e isolado em 1798 por Martin Heinrich Klaproth."
+ },
+ "element:Th": {
+  "generated_by": "claude (chat)",
+  "summary": "O tório é um elemento químico, ou seja, uma substância formada por átomos de um mesmo tipo, e tem o símbolo Th. À temperatura ambiente, ele se encontra no estado sólido. Foi descoberto em 1828 por Jöns Jacob Berzelius, que lhe deu esse nome em homenagem a Thor, deus do trovão da antiga religião nórdica."
+ },
+ "element:Ti": {
+  "generated_by": "claude (chat)",
+  "summary": "O titânio é um metal cinza, leve, forte e de baixa densidade, com aspecto metálico e lustroso. Ele resiste à corrosão causada pela água do mar e pelo cloro, e é muito usado em ligas leves. Seu composto mais comum, o dióxido de titânio, dá cor branca intensa a tintas. O elemento aparece em quase todas as rochas, solos e corpos de água, e é extraído sobretudo do rutilo e da ilmenita."
+ },
+ "element:Tl": {
+  "generated_by": "claude (chat)",
+  "summary": "O tálio é um elemento químico de símbolo Tl, cujo nome vem do grego thallós, que significa ramo verde. É um metal mole e maleável, sólido à temperatura ambiente, e altamente tóxico, por isso já foi usado como veneno para ratos e insetos. Hoje é empregado em detectores de radiação infravermelha e gama e em medicina nuclear. Foi descoberto em 1861 por William Crookes, na Inglaterra."
+ },
+ "element:Tm": {
+  "generated_by": "claude (chat)",
+  "summary": "O túlio é um elemento químico de símbolo Tm, cujo nome vem do grego Thule, nome de uma ilha. À temperatura ambiente encontra-se no estado sólido, e faz parte do grupo das terras raras. É encontrado, junto com outras terras raras, no mineral monazita. Por causa do preço elevado, o túlio e seus compostos ainda não têm aplicação economicamente viável. Foi descoberto em 1879 pelo sueco Per Teodor Cleve."
+ },
+ "element:Ts": {
+  "generated_by": "claude (chat)",
+  "summary": "O tenesso é um elemento químico transurânico, de símbolo Ts, provavelmente um sólido de coloração escura. Ele é um átomo superpesado e altamente instável, sem isótopos estáveis conhecidos. Em 2015, a IUPAC e a IUPAP confirmaram sua descoberta, e o nome foi oficializado, em referência ao estado norte-americano do Tennessee."
+ },
+ "element:U": {
+  "generated_by": "claude (chat)",
+  "summary": "O urânio é um elemento químico metálico e radioativo, isto é, que libera radiação de forma espontânea, além de natural e comum. Ele é usado como combustível em usinas nucleares para gerar energia elétrica, e também na indústria bélica, em bombas atômicas e em bombas de hidrogênio. Foi descoberto em 1789 pelo alemão Martin Klaproth e foi o primeiro elemento em que se descobriu a radioatividade."
+ },
+ "element:V": {
+  "generated_by": "claude (chat)",
+  "summary": "O vanádio é um metal cinza-prateado, dúctil, isto é, que pode ser esticado em fios, e maleável, ou seja, que pode ser moldado a martelo. Ele forma uma camada superficial de óxido que retarda sua oxidação, fenômeno chamado passivação. A maior parte do vanádio é usada em aços e outras ligas, nas quais pequenas adições mudam a resistência e o desgaste. Seus compostos servem como catalisadores e em baterias de fluxo para armazenar eletricidade."
+ },
+ "element:W": {
+  "generated_by": "claude (chat)",
+  "summary": "O tungstênio é um elemento químico de símbolo W, de cor branco-acinzentada quando não está combinado com outros elementos. Na natureza só aparece combinado, e seus minérios mais importantes são a volframita e a scheelita. Possui o ponto de fusão mais alto entre todos os metais e é muito denso, cerca de 19,3 vezes mais que a água. Suas ligas são usadas em filamentos de lâmpadas incandescentes, tubos de raios X e superligas, além de projéteis militares."
+ },
+ "element:Xe": {
+  "generated_by": "claude (chat)",
+  "summary": "O xenônio, cujo nome vem do grego xénos, que significa estrangeiro, é um elemento químico de símbolo Xe. Ele é um dos gases nobres, grupo de gases que costumam reagir pouco, e à temperatura ambiente está no estado gasoso. É inodoro, incolor e muito pesado, e aparece em traços na atmosfera terrestre. Sua principal aplicação é na fabricação de dispositivos emissores de luz, como lâmpadas estroboscópicas e bactericidas."
+ },
+ "element:Y": {
+  "generated_by": "claude (chat)",
+  "summary": "O ítrio é um metal sólido em temperatura ambiente, comum em minérios de lantanídeos, uma série de elementos parecidos entre si. Minério é uma rocha ou mineral do qual se extrai um metal. Dois de seus compostos são usados para obter a imagem vermelha em televisões coloridas."
+ },
+ "element:Yb": {
+  "generated_by": "claude (chat)",
+  "summary": "O itérbio é um elemento químico de símbolo Yb, com nome em homenagem à cidade sueca de Ytterby. É um metal prateado e macio da série dos lantanídios, encontrado nos minerais gadolinita, monazita e xenótimo. Às vezes se associa ao ítrio e é usado em alguns aços, embora tenha poucas aplicações. À temperatura ambiente está no estado sólido e foi descoberto em 1878 por Jean Charles Galissard de Marignac."
+ },
+ "element:Zn": {
+  "generated_by": "claude (chat)",
+  "summary": "O zinco é um metal sólido e um pouco quebradiço em temperatura ambiente, cuja superfície recém-exposta tem brilho branco-azulado. Esse brilho se torna fosco com a formação de uma camada de produtos de oxidação. Seu principal uso é proteger o ferro e o aço da corrosão, por galvanização, processo que recobre o metal com uma camada de zinco. Ele também integra ligas metálicas, pilhas e baterias, e seu óxido é usado em pigmentos, borrachas e protetores solares."
+ },
+ "element:Zr": {
+  "generated_by": "claude (chat)",
+  "summary": "O zircônio é um metal duro que resiste bem à corrosão, e à temperatura ambiente encontra-se no estado sólido. Seu uso principal é no revestimento de reatores nucleares, equipamentos que produzem energia a partir de reações nucleares. O nome vem do francês zircon, palavra ligada ao zircão, um mineral."
+ }
+}
